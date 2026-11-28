@@ -1,0 +1,39 @@
+{
+  "story_code": "CH-666-0061",
+  "category": "6",
+  "channel": "CH-666",
+  "title": "光刻機的呼吸",
+  "subtitle": "一份關於校準漂移與未知現象的訪談紀錄",
+  "slug": "breath-of-the-stepper",
+  "summary": "半導體實驗室的資深校準員陳志遠在離職前接受匿名訪談，講述他發現的異常：最新一代光刻機的校準數值會隨著國際局勢的緊張度而漂移。從熱膨脹理論到量子干涉假設，層層剝開的卻是測量標準本身的崩塌。當他試圖用退休前輩留下的筆記本找回基準，發現自己已成為下一任「持筆者」。",
+  "content": "<p><strong>第一章｜受訪者</strong></p>\n\n<p>錄音開始於二○二四年十一月十五日，上午九時十七分。地點不公開，受訪者要求以化名「陳志遠」稱呼。訪談者代號 K-7，隸屬於獨立調查小組，無官方背景。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>請確認你的身分與過往經歷。</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>我在新竹科學園區某實驗室服務廿三年，職稱資深光學校準工程師。專長是深紫外與極紫外光刻系統的波前像差校正。去年十月離職，理由寫「個人健康因素」。實際上……我還在嘗試理解那臺機器最後給我的資料。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>「那臺機器」指的是？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>代號 A32，臺積電內部測試線上的一臺實驗型高數值孔徑 EUV 光刻系統。全球僅有三臺，其中一臺在荷蘭維爾德霍芬總部，一臺在亞利桑那研發中心，這臺在新竹。我們叫它「小荷蘭」，因為光學模組是 ASML 工程師親自飛來安裝的。</p>\n\n<p><em>—— 受訪者停頓約四秒，喝了一口水 ——</em></p>\n\n<p><strong>第二章｜第一次漂移</strong></p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>一切始於二○二三年十月十七日。那天早上例行校準，Zernike 多項式第 11 項——球差項——讀數偏移了 0.8 奈米。規格容許誤差是 ±0.3 奈米。我以為是熱膨脹，檢查恆溫室記錄：溫度 22.00 ± 0.01 攝氏度，濕度 45% ± 2%，全在範圍內。重測三次，漂移不變。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>你當時怎麼處理？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>按流程回報。製程整合工程師說「可能是光罩汙染」，安排清洗。清洗後漂移變成 1.2 奈米。那週我們拆了光學模組四次，更換了兩組投影鏡筒，甚至換掉了光源模組的集熱器。漂移不但沒好，反而開始出現週期性。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>週期性？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>每天早上八點校準，數值都不同。我把三十天的資料畫成圖，發現漂移幅度與……與某個外部指數高度相關。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>什麼指數？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong><mark>芝加哥期權交易所波動率指數。VIX。所謂的「恐慌指數」</mark>。相關係數 0.91。VIX 每上升一點，球差漂移就增加 0.04 奈米。那天 VIX 衝到 22.3，漂移正好 1.2 奈米左右。</p>\n\n<p><strong>第三章｜筆記本</strong></p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>你沒有向主管報告這個發現？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>報告過。主管說「別把迷信帶進潔淨室」，要我專注在熱力學模型上。但我私下繼續記錄。十一月某天，退休前輩林伯伯——林維翰，前 ASML 現場應用工程師，七十歲還回聘當顧問——在我工位上放了一本舊筆記本。封面沒字，裡面全是手寫資料，日期從一九九八年開始。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>內容是？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>早期是傳統光刻機的對準誤差記錄。但從二○○五年起，他開始標註「外部耦合因子」。九一一事件那天，他寫：「所有機器同時呼吸了一次，漂移 3.7 奈米，持續六小時。」二○○八年金融海嘯：「連續三週，每日漂移與道瓊指數同步，相位差不到兩小時。」他用紅筆圈出一句話：<em>「測量標準不再中立，當世界施加壓力，標桿會彎曲。」</em></p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>你信了？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>當時覺得是老人家的浪漫想像。直到二○二四年三月，荷蘭政府宣佈限制對華出口最先進浸沒式光刻機。那天凌晨三點，A32 還在跑良率測試，沒人操作。遠端監控系統記錄到波前像差突然歸零——完美球差，零點零零奈米。持續了十七分鐘。事後查日誌，那十七分鐘對應荷蘭國會投票透過法案的時段。</p>\n\n<p><em>—— 受訪者雙手交疊，指節發白 ——</em></p>\n\n<p><strong>第四章｜量子假設與失敗</strong></p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>我試著用物理解釋。量子糾纏？真空漲落？卡西米爾效應？甚至聯絡了臺大物理系一位研究量子重力的教授，他笑說「除非你的光刻機裡住著薛丁格的貓」。但我發現一個更詭異的事：當我嘗試用林伯伯筆記本裡的「修正公式」——把 VIX 指數加權納入校準模型——機器聽話了。良率從 68% 爬回 92%。主管以「創新校準法」給我績效獎金。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>那問題解決了？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>沒有。修正公式需要每日更新權重係數。而係數的計算方式……林伯伯沒寫完。筆記本最後幾頁是空白的，只有一行鉛筆字：<em>「當你開始修正它，你就成了它的一部分。下一任持筆者，請記得在恐懼平靜時刻寫下基準。」</em> 我花了半年嘗試推導係數規律，發現它不是數學函式，而是一種……判斷。你必須決定今天的世界「有多緊張」。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>主觀判斷？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>更糟。<strong>判斷會改變機器</strong>。我在筆記本上寫下「今日恐慌度：中等」，機器漂移就收斂；寫「極高」，漂移就放大。我做過雙盲測試，讓同事小吳代寫，他不知道實際 VIX，機器跟著他寫的走，不跟著真實資料走。那一刻我明白：<mark>校準不再是測量，而是協商</mark>。我們在跟某個未知實體協商「奈米」的定義。</p>\n\n<p><strong>第五章｜最後一次校準</strong></p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>所以你離職了。</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>去年十月十五日，我執行最後一次校準。那天國際局勢……很複雜。美國大選前夕，中東衝突升級，臺灣海峽有軍演。VIX 38.6。我坐在 A32 前，筆記本開啟在空白頁。我知道如果我寫下數字，機器就會聽話，良率會漂亮，下一任校準員會繼承這本筆記本，繼續這場協商。但如果我不寫……</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>你沒寫？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>我合上筆記本。關閉監控軟體。走出潔淨室時，聽見機器發出一聲極低頻的嗡鳴，像是……像是呼氣。後來聽說那天下午 A32 自己觸發緊急停機，光源模組過熱燒毀，損失超過三億新臺幣。官方報告寫「冷卻系統異常」。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>筆記本呢？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>留在工位抽屜。鎖著。鑰匙我還在身上。</p>\n\n<p class=\"dialogue\"><strong>K-7：</strong>為什麼要接受這次訪談？</p>\n\n<p class=\"dialogue\"><strong>陳志遠：</strong>因為昨晚夢到林伯伯。他坐在我的舊工位，手裡拿著筆記本，對我說：「權重係數已經收斂了，孩子。下一輪該換誰拿筆了？」醒來時手心全是汗，床頭櫃上……多了一本舊筆記本。封面沒字。翻開第一頁，是我的字跡，寫著：<em>「二○二四年十一月十四日，恐慌度：未知。基準待定。」</em></p>\n\n<p><em>—— 錄音結束於上午十時零三分。受訪者離開時將一把鑰匙放在桌上，未帶走筆記本。——</em></p>\n\n<p><strong>第六章｜附錄</strong></p>\n\n<blockquote>\n<p>後續調查補充：</p>\n\n<p>1. 經比對，受訪者所述 A32 機臺於二○二四年十月十五日確因光源模組過熱報廢，官方損失金額為新臺幣 3.2 億元。</p>\n\n<p>2. 受訪者工位抽屜於訪談後三天被同事清理，未發現筆記本。鑰匙現存證物袋中。</p>\n\n<p>3. 同事小吳（化名）於二○二四年十一月二十日請假，至今未返崗。其租屋處門鎖完好，屋內桌上放著一本封面無字的筆記本，首頁鉛筆字跡：<em>「二○二四年十一月十九日，恐慌度：低。基準：0.00 奈米。」</em></p>\n\n<p>4. 同日，亞利桑那研發中心同型號機臺記錄到一次不明波前像差歸零事件，持續十七分鐘。當地時間對應臺灣十一月二十日凌晨三點。</p>\n\n<p>5. 荷蘭維爾德霍芬總部機臺無異常記錄，但現場工程師報告聽見「極低頻嗡鳴聲」，聲學分析顯示基頻 18.7 Hz，接近人體聽覺下限。</p>\n</blockquote>\n\n<p><em>紀錄結束。此檔案不存在於任何官方資料庫中。</em></p>",
+  "horror_score": 26,
+  "horror_type": [
+    "unknown_phenomenon"
+  ],
+  "fantasy_level": "supernatural",
+  "narrative_style": "interview_transcript",
+  "pacing": "slow_burn",
+  "ending_type": "cyclic",
+  "perspective": "witness",
+  "story_structure": "found_document",
+  "adaptation_mode": "inspired_by_consequence",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-11-27",
+  "case_date": "",
+  "source_hash": "542ae9e4781b",
+  "event_hash": "036ed43cd411",
+  "source_url": "https://news.ifeng.com/c/8yP6ZIlV29T",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1125931832,
+  "director_analysis": {
+    "anomaly_core": "測量標準與觀測者主觀判斷產生耦合，校準行為不再是客觀測量，而是與未知實體的協商過程；恐懼指數（VIX）作為宏觀壓力的量化投影，成為異常漂移的觸媒。",
+    "character_core": "陳志遠是見證者與參與者的雙重角色，從理性工程師轉為被迫承擔「持筆者」責任的悲劇人物；其離職非逃避，而是拒絕繼續協商後的道德選擇，卻發現迴圈早已將下一人捲入。",
+    "internal_rule": "1. 異常漂移與宏觀恐慌指數相關，但非單向因果。2. 修正公式需每日主觀判斷「恐慌度」，判斷內容決定機器行為。3. 筆記本為傳遞媒介，持有者自動成為下一任校準協商者。4. 拒絕協商會導致機器實體損壞，但迴圈不會中斷，只會轉移至下一臺同型機或下一人。5. 「基準」一旦寫下即具備約束力，不可撤銷，只能由下任持筆者重新定義。"
+  },
+  "created_at": "2026-11-28T22:08:18.978872Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-666-0061_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-666-0061_scene_open.webp,https://oodh.eu.cc/images/CH-666-0061_scene.webp,https://oodh.eu.cc/images/CH-666-0061_scene_end.webp"
+}
