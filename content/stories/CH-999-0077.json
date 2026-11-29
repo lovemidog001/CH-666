@@ -1,0 +1,40 @@
+{
+  "story_code": "CH-999-0077",
+  "category": "9",
+  "channel": "CH-999",
+  "title": "縫隙中的走秀",
+  "subtitle": "當時尚聯名成為認知危機的入口",
+  "slug": "runway-in-the-crack",
+  "summary": "一場跨國時尚聯名引發的異常現象，透過多位目擊者的口述，揭示現實邊緣被剪輯、重組的可怕過程。",
+  "content": "<p><strong>第一章｜最初的剪影</strong></p>\n\n<p class=\"dialogue\"><strong>採訪者：</strong>請說明你第一次注意到異常的時間與地點。</p>\n\n<p class=\"dialogue\"><strong>陳怡（前服裝編輯）：</strong>去年十一月，臺北信義區的快閃店開幕日。當時 Zara 與日本品牌 Kolor 聯名推出的限量外套掛在展示架上，顏色比照片更深、更亮，彷彿會自行發光。</p>\n\n<p class=\"dialogue\"><strong>採訪者：</strong>你當時有拍照或錄影嗎？</p>\n\n<p class=\"dialogue\"><strong>陳怡：</strong>有，但手機畫面一靠近外套就會出現條狀幹擾，像是有人在畫面上剪輯時間。我以為是螢幕故障，直到同事也看見同樣現象。</p>\n\n<p><strong>第二章｜剪輯的證詞</strong></p>\n\n<blockquote>\n<p class=\"dialogue\"><strong>林澤（自由攝影師）：</strong>我受邀拍攝開幕活動，鏡頭對準模特兒走秀的瞬間，畫面突然出現重疊的影像——同一件外套在不同季節、不同城市同時出現。那不是後製，而是鏡頭捕捉到的實時重疊。</p>\n\n<p class=\"dialogue\"><strong>採訪者：</strong>你有保留原始檔案嗎？</p>\n\n<p class=\"dialogue\"><strong>林澤：</strong>原始 RAW 檔在匯入電腦後自動重組，時間標籤亂序，甚至出現未來日期的 EXIF 資訊。我試圖還原，卻發現每次開啟檔案，畫面都會微幅改變，彷彿檔案本身在呼吸。</p>\n</blockquote>\n\n<p><strong>第三章｜認知的裂縫</strong></p>\n\n<p class=\"dialogue\"><strong>吳教授（認知神經學家）：</strong>這類現象屬於認知危害範疇。當視覺系統接收到無法歸類的重疊影像，大腦會嘗試用既有經驗拼湊解釋，導致記憶出現「剪輯感」。受訪者描述的「時間被剪輯」，實際上是大腦在處理不可相容資訊時產生的幻覺。</p>\n\n<p class=\"dialogue\"><strong>採訪者：</strong>但為何會集中在這次聯名活動？</p>\n\n<p class=\"dialogue\"><strong>吳教授：</strong>聯名設計中融入了特定幾何圖案，經光譜分析發現其反射頻率接近人腦 α 波段。這可能形成一種現實扭曲的共振場，使觀察者的感知邊界模糊，產生宇宙恐怖層面的「現實彎曲」感覺。</p>\n\n<p><em>—— 三小時後，地下實驗室 ——</em></p>\n\n<p class=\"dialogue\"><strong>實驗助理小林：</strong>我們嘗試在遮蔽室重現外套的光譜，結果儀器記錄到空間座標出現微小位移，約 0.003 公尺，但方向不固定，隨觀察者注視點而改變。</p>\n\n<p class=\"dialogue\"><strong>採訪者：</strong>這代表什麼？</p>\n\n<p class=\"dialogue\"><strong>小林：</strong>代表觀察行為本身改變了區域性時空度量。外套不只是衣物，它是一個<mark>認知錨點</mark>，將觀察者的意識與某個平行可能性連結。</p>\n\n<p><strong>尾聲｜未縫合的縫隙</strong></p>\n\n<p>採訪結束時，陳怡拿出那件外套的殘布，布料邊緣仍在微微顫動，彷彿仍在呼吸。林澤的相機螢幕依舊顯示著重疊的走秀畫面，吳教授的筆記本上多出一行未寫完的公式。沒有人能說清聯名背後的設計師是否知曉這一切，也沒有人能確定下一件聯名產品會在哪個城市、哪個時間點再次撕開現實的縫隙。調查仍在進行，但每一次靠近真相，都感覺像是在替未知的剪輯師遞上新的素材。</p>",
+  "horror_score": 50,
+  "horror_type": [
+    "cognitive_hazard",
+    "cosmic_horror"
+  ],
+  "fantasy_level": "reality_bending",
+  "narrative_style": "interview_transcript",
+  "pacing": "steady",
+  "ending_type": "open",
+  "perspective": "witness",
+  "story_structure": "multiple_testimonies",
+  "adaptation_mode": "inspired_by_core_mystery",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-11-28",
+  "case_date": "",
+  "source_hash": "320c03113357",
+  "event_hash": "1c8b0d1b718c",
+  "source_url": "https://n.yam.com/Article/20261129676921",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1157495018,
+  "director_analysis": {
+    "anomaly_core": "聯名服裝的特定幾何圖案與光譜產生共振，形成認知錨點，導致觀察者感知到時間與空間的重疊剪輯，進而引發現實彎曲。",
+    "character_core": "三位核心證人分別代表媒體記錄者、視覺捕捉者與學理解釋者，彼此視角交錯拼湊出不可完整驗證的異常全貌。",
+    "internal_rule": "觀察行為即干涉：任何直接注視或記錄該聯名產品的行為，都會改變區域性時空度量，使影像、記憶與儀器資料出現非線性重組。"
+  },
+  "created_at": "2026-11-29T16:12:25.019979Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-999-0077_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-999-0077_scene_open.webp,https://oodh.eu.cc/images/CH-999-0077_scene.webp,https://oodh.eu.cc/images/CH-999-0077_scene_end.webp"
+}
