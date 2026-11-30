@@ -1,52 +1,53 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "count": 1,
   "stories": [
     {
-      "story_code": "CH-999-0078",
-      "category": "9",
-      "channel": "CH-999",
-      "title": "雲海山脈廢屋裡的第七次實驗錄影帶",
-      "subtitle": "一名攝影師在山谷發現七捲詭異錄影帶，揭開身體與記憶的雙重詛咒",
-      "slug": "yunhai-shanmai-feiwu-diqi-ci-shiyan-luyingdai",
-      "summary": "自由攝影師陳宇深入雲海山脈廢屋，發現七捲標記實驗的 VHS 錄影帶。觀看過程中他經歷皮膚黑斑蔓延、記憶斷層，並在影像中看見自己身穿白袍站在儀式中央。隨著第七捲帶子播放，時間線閉環，原來他早已是實驗主體，身體與認知在迴圈中不斷轉化，最終在石碑上看見自己的名字，鏡頭捕捉到他長出黑紫斑塊仍微笑的臉。",
-      "content": "<p><strong>第一章｜山谷的錄影帶</strong></p>\n\n<p>我是陳宇，自由攝影師，因為一則廢棄山屋的傳聞而獨自深入雲海山脈的幽靜谷地。隨著車輪碾過碎石的聲音，我感到一陣莫名的寒意滲入骨髓。</p>\n\n<p>在屋內角落，我發現一個鐵盒，裡面整齊排列著七捲舊式 VHS 錄影帶，標籤上用紅筆潦草寫著「實驗一」到「實驗七」。</p>\n\n<p><em>那一刻，直覺告訴我這不是普通的探險素材，但好奇心像毒藤一樣纏繞著我。</em></p>\n\n<p><strong>第二章｜身體的異變</strong></p>\n\n<p>我將第一捲帶子放入播放機，畫面顯示一群身穿白袍的人圍坐在發光的石圈前，口中念著不知名的咒語。隨著聲音逐漸尖銳，畫面中的人開始出現<mark>皮膚呈現黑紫色的斑塊</mark>，隨即迅速腐爛、剝落。</p>\n\n<p>畫面切換到特寫，手指像枯枝般斷裂，鮮血混合著不明的黑色液體滴落在地，聲音卻依然平靜，彷彿這一切早已在劇本中安排妥當。</p>\n\n<p><blockquote>「身體只是容器，痛楚是通往更高維度的鑰匙。」</blockquote></p>\n\n<p>我看著螢幕，胃部一陣痙攣，手指不自覺地摩挲著自己的手臂，彷彿那些黑斑正順著血管向我爬來。</p>\n\n<p><strong>第三章｜記憶的裂縫</strong></p>\n\n<p>第二天清晨，我醒來時發現記憶出現斷層：昨晚的錄影帶內容在我腦海中重複播放，卻無法回想起自己是如何關掉機器、爬上床鋪的。</p>\n\n<p>桌上的筆記本多出幾行字跡，字型與我平時截然不同，寫著：「<mark>第七次實驗，主體已同步</mark>」。</p>\n\n<p><em>我試圖大聲質問空氣，卻只聽到自己的回聲在空蕩蕩的屋子裡來回撞擊。</em></p>\n\n<p>當我再次播放第二捲帶子，畫面出現的是我自己——穿著同樣的白袍，站在石圈中央，雙眼空洞地對著鏡頭微笑。</p>\n\n<p><strong>第四章｜迴圈的真相</strong></p>\n\n<p>那一刻，所有碎片拼湊成一個可怕的圖景：我並非旁觀者，而是實驗的<strong>第七號主體</strong>，每一次觀看都將我推向更深的認知危機，身體也在不知不覺中完成了「轉化」。</p>\n\n<p>錄影帶的時間碼顯示，最早的一捲錄製於三十年前，而最新的一捲正是今天清晨的畫面，時間線形成一個封閉的環。</p>\n\n<p><blockquote>「當你看見自己時，儀式才真正開始。」</blockquote></p>\n\n<p><strong>第五章｜最後一幀</strong></p>\n\n<p>我顫抖著關閉播放機，螢幕陷入黑暗，唯有微弱的指示燈仍在閃爍。窗外的霧氣突然散開，露出山谷盡頭一座巨大的石碑，刻著無數名字，最後一行正是<mark>陳宇</mark>。</p>\n\n<p>手中的相機自動對焦，鏡頭捕捉到我自己的臉——皮膚已呈現那熟悉的黑紫斑塊，嘴角卻掛著與錄影帶中一模一樣的微笑。</p>\n\n<p><em>鏡頭前的我，終於明白：我一直都是在看著自己死去，然後再一次重生。</em></p>",
-      "horror_score": 21,
+      "story_code": "CH-666-0062",
+      "category": "6",
+      "channel": "CH-666",
+      "title": "消失的檔案室：記憶的裂縫",
+      "subtitle": "一位調查員在廢棄圖書館追尋被抹除的身分，發現檔案室本身在重寫存在",
+      "slug": "vanishing-archive-memory-crack",
+      "summary": "調查員陳志遠深入廢棄圖書館地下室，追查多起檔案離奇消失案，發現一組斷裂圓環符號指向被系統覆寫的身分記憶，最終自己也成為檔案的一部分。",
+      "content": "<p><strong>第一章｜塵封的地下室</strong></p>\n\n<p>陳志遠站在舊市立圖書館的地下室入口，手電筒光束在潮濕的牆面上顫動。空氣中混著紙張發黴的酸味與一絲不明的金屬腥氣。他攤開的筆記本上，畫著一個反覆出現的符號——一條斷裂的圓環。</p>\n\n<p>三年前，這裡曾發生過一宗離奇的檔案消失案，官方結案報告只寫著「自然損耗」。但陳志遠在調閱舊報紙時，發現每次消失的檔案都與某個特定家族的族譜有關。他決定親自下來，尋找那本被標記為「第七冊」的手寫日記。</p>\n\n<p>腳下的水泥地面因長年滲水而起伏不平，每一步都發出悶響。牆壁上掛著幾幅褪色的黑白照片，照片中的人臉被墨水塗抹，只剩下模糊的輪廓。陳志遠感覺到一陣寒意沿著脊椎爬升，彷彿有人在暗處注視。</p>\n\n<p><strong>第二章｜斷裂的圓環</strong></p>\n\n<p>深處的書架上，灰塵覆蓋的盒子整齊排列，標籤多已脫落。陳志遠輕輕拉開一個標示「1978」的盒子，裡面躺著一卷磁帶，磁帶邊緣纏著一圈紅色膠帶。他記得檔案室的舊記錄提到，這卷磁帶記錄著一次未公開的實驗。</p>\n\n<p>磁帶播放器在角落靜靜等待，陳志遠將磁帶放入，按下播放鍵。沙沙的雜音中，傳出一段低沉的男聲：「身分是可以重寫的，記憶只是資料。」聲音隨後被一陣尖銳的電子音打斷，磁帶隨即停轉。陳志遠的指尖在紅色膠帶上停留，<mark>紅色膠帶</mark>上隱約可見微小的刻痕，像是某種編碼。</p>\n\n<p>他將磁帶收回盒子，隨手拍了拍灰塵。牆上的時鐘指標停在凌晨三點，秒針卻仍在微微顫動。陳志遠在筆記本上畫下第二個斷裂圓環，心中浮現一個猜測：這些符號或許是某種標記，指向被抹除的身分。</p>\n\n<p><strong>第三章｜低語的檔案</strong></p>\n\n<p>一陣微弱的腳步聲從走廊盡頭傳來，陳志遠屏住呼吸，轉身躲進一排廢棄的書架後。光線掃過一張舊辦公桌，桌面上放著一本厚厚的活頁夾，封面印著「身分重組計畫」。</p>\n\n<p class=\"dialogue\">「你不該來這裡。」聲音像是從牆壁內部滲出，帶著金屬般的共鳴。陳志遠沒有回頭，只能聽見自己的心跳在耳邊轟鳴。</p>\n\n<p>活頁夾翻開的頁面上，密密麻麻的手寫字跡記錄著一連串名字，每個名字旁都標註著一組數字程式碼。最後一頁寫著：「物件 07-04，已完成記憶覆寫，待觀察。」陳志遠的指尖觸碰到冰冷的紙張，<strong>一陣電流感順著手臂竄上腦際</strong>。</p>\n\n<p><strong>第四章｜消失的調查員</strong></p>\n\n<p>地下室的燈光突然熄滅，只有手電筒的微弱光暈在黑暗中搖曳。陳志遠感到雙腿沉重，彷彿被無形的繩索牽引著向深處走去。牆壁上的照片開始一張張剝落，露出下面相同的斷裂圓環。</p>\n\n<p>他在最後一間房間找到一臺老舊的終端機，螢幕閃爍著綠色字元：「身分同步完成。歡迎回來，陳志遠。」那一刻，他發現自己的雙手不再屬於自己，指紋在螢幕上留下的痕跡與檔案中的程式碼完全吻合。筆記本上的第三個斷裂圓環自行補全，形成一個完整的圓。</p>\n\n<p><em>—— 調查結束，檔案室重新封存，沒有人會再找到他。</em></p>",
+      "horror_score": 85,
       "horror_type": [
-        "body_horror_extreme",
-        "cognitive_hazard"
+        "identity_horror",
+        "sci_fi_horror",
+        "supernatural"
       ],
-      "fantasy_level": "mythic",
-      "narrative_style": "found_footage",
-      "pacing": "steady",
-      "ending_type": "twist",
-      "perspective": "victim",
+      "fantasy_level": "grounded",
+      "narrative_style": "third_person_omniscient",
+      "pacing": "fragmented",
+      "ending_type": "unsettling_resolution",
+      "perspective": "investigator",
       "story_structure": "slow_reveal",
       "adaptation_mode": "inspired_by_core_mystery",
-      "reveal_density": "balanced",
+      "reveal_density": "subtle",
       "source_kind": "recent_news",
-      "source_date": "2026-11-28",
+      "source_date": "2026-11-29",
       "case_date": "",
-      "source_hash": "bb61f9d3f55c",
-      "event_hash": "12b725d58e1a",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92dWFESm9pakxCQUJfamI3a2Jza1BHQUpaRlV1Y01VNFJhZEZDY3ZWdHF6N0Z6SXE0X3JUMVZrbkVLU2trVTZDdmtEUDhodzNaTE12R1FURHJXV2FY?oc=5",
+      "source_hash": "021f4f5f81b1",
+      "event_hash": "511b35217c88",
+      "source_url": "https://blog.wenxuecity.com/myblog/73066/202611/22914.html",
       "provider_used": "nvidia",
       "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "dice_seed": 1648996447,
+      "dice_seed": 1676382192,
       "director_analysis": {
-        "anomaly_core": "錄影帶記錄的儀式會導致觀看者身體腐爛與認知扭曲，形成閉環時間迴圈",
-        "character_core": "自由攝影師陳宇，好奇心驅使他深入廢屋，最終發現自己即是實驗主體",
-        "internal_rule": "每觀看一捲錄影帶，主體的身體與記憶同步進行一次轉化，第七次完成迴圈"
+        "anomaly_core": "檔案室能以磁帶與終端機形式重寫人員身分與記憶，斷裂圓環為同步標記。",
+        "character_core": "陳志遠，資深獨立調查員，習慣用筆記本記錄符號，理性卻在未知面前逐步失去自我。",
+        "internal_rule": "每當檔案室完成一次身分覆寫，現實中對應的個體會失去原有記憶，並被納入檔案系統；符號出現順序對應覆寫進度。"
       },
-      "created_at": "2026-11-29T22:10:53.497201Z",
-      "cover_image": "https://oodh.eu.cc/images/CH-999-0078_cover.webp",
-      "scene_images": "https://oodh.eu.cc/images/CH-999-0078_scene_open.webp,https://oodh.eu.cc/images/CH-999-0078_scene.webp,https://oodh.eu.cc/images/CH-999-0078_scene_end.webp"
+      "created_at": "2026-11-30T04:10:51.653077Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-666-0062_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-666-0062_scene_open.webp,https://oodh.eu.cc/images/CH-666-0062_scene.webp,https://oodh.eu.cc/images/CH-666-0062_scene_end.webp"
     }
   ],
-  "generated_at": "2026-11-29T22:13:31.677873Z",
+  "generated_at": "2026-11-30T04:12:16.982276Z",
   "channel_counts": {
     "3": 0,
-    "6": 0,
-    "9": 1
+    "6": 1,
+    "9": 0
   }
 }
