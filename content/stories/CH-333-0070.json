@@ -1,0 +1,40 @@
+{
+  "story_code": "CH-333-0070",
+  "category": "3",
+  "channel": "CH-333",
+  "title": "石門村夜敲謎蹤",
+  "subtitle": "自由調查員林逸深入深山村落，追尋失傳驅邪儀式的殘響",
+  "slug": "shimen-village-night-knocking-mystery",
+  "summary": "自由調查員林逸受託前往雲嶺縣石門村，調查村民口中「山神發怒」的怪聲。透過村長證詞、舊錄影帶與紅外線攝影，發現驅邪儀式實為喚醒某種存在，神像裂紋與敲擊聲頻率吻合，儀式結束後敲擊聲仍持續，真相未解。",
+  "content": "<p><strong>第一章｜夜訪山坳</strong></p>\n\n<p>我是林逸，自由調查員，受一位舊識委託，前往雲嶺縣深山的石門村，聽說那裡近半年來頻傳怪聲，村民稱是「山神發怒」。</p>\n\n<p>抵達時天色已暗，山風夾帶濕冷的霧氣，手電筒光束在荒草間顫動。村口的石碑上刻著斑駁的紅字，字跡已模糊不清，只有「鎮邪」兩字依稀可辨。</p>\n\n<p>村長陳伯在廟前等我，臉色蒼白，手裡緊握著一捆香燭。他低聲說：</p>\n\n<blockquote><p>近來每晚子時，廟裡都會傳出敲鐘聲，但廟裡根本沒有鐘。</p></blockquote>\n\n<p>我將隨身攜帶的錄音筒開啟，記下他的話，隨後跟著他走進廟宇後殿。廟內供奉著一尊無臉神像，神像前擺著幾張泛黃的符紙，符紙邊緣燒焦，散發著淡淡的焦糊味。</p>\n\n<p><strong>第二章｜舊錄影帶</strong></p>\n\n<p>隔日清晨，我在村長家翻出一盒舊式錄影帶，標籤寫著「一九九八年驅邪儀式」。影帶磁帶已有些發黴，但畫面仍可辨認。</p>\n\n<p>畫面中，幾名身穿紅袍的道士圍繞神像跳動，口中唸著不知名的咒語，手中握著桃木劍，劍尖指向神像額頭。每當咒語聲落，神像便會微微震動，彷彿有什麼在內部掙扎。</p>\n\n<p>我將影帶轉存為數位檔，逐幀分析，發現第 27 分 13 秒處，神像額頭出現一道<mark>細微的裂紋</mark>，裂紋隨著咒語頻率擴大，最後在畫面消失前瞬間崩裂。</p>\n\n<p>這段畫面讓我聯想到村長口中的「敲鐘聲」，或許那不是鐘，而是神像內部某種共振。</p>\n\n<p><strong>第三章｜祭壇低語</strong></p>\n\n<p>晚上，我與村裡的年輕攝影師阿華合作，架設紅外線攝影機於廟後殿，試圖捕捉子時的異象。阿華告訴我，他曾在大學修過民俗學，對「駐馬鎮邪」這類儀式有基礎認知。</p>\n\n<p>子時將近，廟內一片死寂，唯有風聲穿過簷瓦。錄音筒突然捕捉到一連串低沉的<strong>敲擊聲</strong>，節奏緩慢而規律，像是心跳。</p>\n\n<p>阿華在耳機中聽見後，臉色大變，低聲說：</p>\n\n<blockquote><p>這聲音……像是有人在敲打木魚，但木魚早已不在廟裡。</p></blockquote>\n\n<p>我將錄音回放，發現聲音訊率與影帶中神像震動的頻率幾乎完全吻合。這讓我意識到，儀式可能並非單純驅邪，而是在<mark>喚醒某種存在</mark>。</p>\n\n<p><strong>第四章｜未盡的儀式</strong></p>\n\n<p>儀式結束後，村長陳伯神情恍惚，雙手不自覺地摩挲著香燭。他喃喃自語：「神像裂了，鎮邪的符也失效了……」</p>\n\n<p>我將所有錄音、影像、筆記整理成一份<em>調查報告</em>，準備交給委託人。但報告的最後一頁，卻留有一行未完成的字句：「……若再聽見敲擊，請勿靠近。」</p>\n\n<p>至今，石門村的夜晚依舊傳來那種規律的敲擊聲，沒人知道它從何而來，也沒人敢再進廟後殿。我的調查在此暫停，或許真正的答案，還藏在下一輪子時的霧氣裡。</p>",
+  "horror_score": 51,
+  "horror_type": [
+    "exorcism",
+    "folk_belief"
+  ],
+  "fantasy_level": "slightly_unreal",
+  "narrative_style": "found_footage",
+  "pacing": "slow_burn",
+  "ending_type": "open",
+  "perspective": "investigator",
+  "story_structure": "multiple_testimonies",
+  "adaptation_mode": "inspired_by_clue",
+  "reveal_density": "subtle",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-01",
+  "case_date": "",
+  "source_hash": "a4f2b978b6b9",
+  "event_hash": "43843a7aa788",
+  "source_url": "https://blog.wenxuecity.com/myblog/56881/202612/196.html",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1278431844,
+  "director_analysis": {
+    "anomaly_core": "驅邪儀式實為喚醒封印於神像內的未知存在，敲擊聲為共振頻率的外顯表現",
+    "character_core": "林逸以理性調查員視角切入，透過多方證詞與影像逐步逼近真相，仍保留懷疑與未解",
+    "internal_rule": "儀式頻率與神像物理共振耦合，若頻率持續則存在持續被喚醒；符紙與香燭僅為延緩而非封印"
+  },
+  "created_at": "2026-12-02T18:12:13.465532Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-333-0070_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-333-0070_scene_open.webp,https://oodh.eu.cc/images/CH-333-0070_scene.webp,https://oodh.eu.cc/images/CH-333-0070_scene_end.webp"
+}
