@@ -1,0 +1,41 @@
+{
+  "story_code": "CH-333-0071",
+  "category": "3",
+  "channel": "CH-333",
+  "title": "鏡中祖靈的詛咒",
+  "subtitle": "一場野生生物攝影賽，喚醒了沉睡百年的家族詛咒",
+  "slug": "mirror-ancestor-curse",
+  "summary": "攝影師林宇在比賽中捕捉到一張異常影像，鏡頭裡的生物並非現世生物，而是祖先留下的靈體。隨著調查深入，他發現家族世代流傳的詛咒早已在血脈中悄然運作，最終在鏡頭前迎來悲劇收場。",
+  "content": "<p><strong>第一章｜鏡頭下的異象</strong></p>\n\n<p>林宇站在濕冷的山谷裡，手中的相機鏡頭對準一隻從未見過的白色鹿。牠的眼眸像兩汪深不見底的古井，倒映著林宇自己蒼白的臉。快門聲響起的瞬間，畫面凝結成一張靜止的影像，卻在螢幕上微微顫動，彷彿有什麼東西正從相片中滲出來。</p>\n\n<p><em>這不是野生動物，</em>林宇在心底低語，<em>這是某種記憶的投射。</em> 他記得祖母曾在深夜對著舊相簿嘆息，說家族的血脈裡藏著「看不見的眼睛」。當時他以為只是迷信，現在卻在鏡頭前親眼目睹。</p>\n\n<p><mark>白鹿的角尖微微發光</mark>，光芒沿著相機的感光元件爬進記憶卡，隨著電流一路竄入林宇的指尖。他感到一陣刺骨的寒意，彷彿有無數冰冷的手指順著血管向心臟攀爬。</p>\n\n<p><strong>第二章｜祖靈的低語</strong></p>\n\n<p>回到城市的公寓，林宇將照片上傳至比賽平臺。評審團的留言紛紛稱讚「前所未有的視覺衝擊」，卻無人察覺照片背後的異樣。只有林宇在深夜獨自盯著螢幕，看見白鹿的眼神在畫面中緩緩轉動，直視著他。</p>\n\n<p>那一夜，夢境被一連串破碎的畫面填滿：祖父在戰火中抱著相機，拍下一張張模糊的臉孔；曾祖母在祭壇前焚燒著寫滿名字的紙錢，口中念著不知名的咒語。每一幀都伴隨著同一句低語：「<em>血脈不斷，詛咒不滅。</em>」</p>\n\n<p>醒來時，林宇發現床頭櫃上的相機自動開啟，螢幕顯示著一張新照片——那是他自己睡著的樣子，額頭上浮現出一道淡淡的符文，與白鹿角尖的光芒一模一樣。</p>\n\n<p><strong>第三章｜調查的迷霧</strong></p>\n\n<p>為了弄清真相，林宇開始翻閱家族舊日記。字跡斑駁的頁面記載著一項古老協議：每代長子必須在滿月之夜，以鏡頭捕捉「靈界的倒影」，作為家族延續的代價。違者將遭「祖靈吞噬」，肉身化為灰燼，靈魂永困鏡中。</p>\n\n<p>他找到一張泛黃的照片，背面用毛筆寫著：「<mark>第七代，林宇</mark>」。筆跡與祖母的字跡一致，日期正是今日。林宇的心臟猛烈撞擊肋骨，他意識到自己早已被安排進這場儀式，無法逃脫。</p>\n\n<p>就在他決定銷毀相機、斷絕詛咒的那一刻，房間的燈光閃爍，白鹿的身影從螢幕中緩緩走出，四蹄無聲地踏在木地板上，眼中倒映著林宇驚恐的臉。</p>\n\n<p><strong>第四章｜鏡中悲劇</strong></p>\n\n<p>白鹿低下頭，角尖輕觸林宇的額頭。符文瞬間亮起，化作一道金光將林宇的意識吸入相機的感光元件。他看見自己的一生在畫面中快速倒轉：出生、第一次拿起相機、祖母的叮嚀、比賽的榮耀，最後定格在這一刻——他成為了下一張照片的主角。</p>\n\n<p>相機發出最後一聲快門聲，畫面定格。螢幕上只剩下一張空白的相片，角落隱約可見一隻白鹿的剪影，彷彿在無聲地守望著下一個被詛咒的靈魂。</p>\n\n<p><blockquote>「血脈不斷，詛咒不滅。」</blockquote>\n\n<p><em>—— 故事在此結束，鏡頭仍在等待下一位獵手。</em></p></p>",
+  "horror_score": 46,
+  "horror_type": [
+    "curse",
+    "afterlife_glimpse",
+    "ancestral_sin"
+  ],
+  "fantasy_level": "mythic",
+  "narrative_style": "third_person_limited",
+  "pacing": "disorienting",
+  "ending_type": "tragic",
+  "perspective": "entity",
+  "story_structure": "slow_reveal",
+  "adaptation_mode": "inspired_by_investigation",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-02",
+  "case_date": "",
+  "source_hash": "481baf4fbe14",
+  "event_hash": "b860e626bd52",
+  "source_url": "https://www.ifanr.com/1697383",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1476171939,
+  "director_analysis": {
+    "anomaly_core": "祖靈透過鏡頭與影像媒介傳遞詛咒，將家族長子的靈魂囚禁於相片中，形成代代相傳的靈異迴圈。",
+    "character_core": "林宇作為第七代長子，既是攝影師也是詛咒的承載者，他的好奇心與職業習慣使他無法抗拒鏡頭的召喚，最終在悲劇中完成儀式。",
+    "internal_rule": "每代長子必須在滿月之夜以鏡頭捕捉靈界倒影，違者將被祖靈吞噬；影像媒介為詛咒的載體，照片一旦生成即不可逆。"
+  },
+  "created_at": "2026-12-03T09:03:12.044133Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-333-0071_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-333-0071_scene_open.webp,https://oodh.eu.cc/images/CH-333-0071_scene.webp,https://oodh.eu.cc/images/CH-333-0071_scene_end.webp"
+}
