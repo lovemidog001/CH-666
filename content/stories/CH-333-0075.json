@@ -1,0 +1,40 @@
+{
+  "story_code": "CH-333-0075",
+  "category": "3",
+  "channel": "CH-333",
+  "title": "舊巷口的低語",
+  "subtitle": "一場跨越時空的驅魔見證",
+  "slug": "old-alley-whisper",
+  "summary": "民俗學者在舊巷蒐集證詞，發現驅魔與通靈交織的異象，隨著證詞層層揭開，時間彷彿倒流，結局又回到起點。",
+  "content": "<p><strong>第一章｜巷口的收集者</strong></p>\n\n<p>林志遠是個專門蒐集民間異聞的自由撰稿人，他在舊巷口的舊茶館租了一張舊桌，手邊放著錄音筆與筆記本。巷子兩旁的紅磚牆剝落，風吹過時總夾帶一絲若有若無的低語，彷彿牆內藏著什麼不願被遺忘的秘密。</p>\n\n<p>他開始訪問常在此巷弄穿梭的居民，記下每一段關於「夜半聽見敲門聲」的敘述。受訪者多半語焉不詳，只說「那是阿婆的聲音」，卻無人能說清阿婆是誰。林志遠在筆記本上畫下<mark>紅磚牆縫隙</mark>與<mark>半夜三點</mark>兩個關鍵標記，準備往更深處挖掘。</p>\n\n<p><em>—— 三小時後，地下室 ——</em></p>\n\n<p><strong>第二章｜通靈者的證言</strong></p>\n\n<blockquote>\n<p>「我叫陳靜宜，從小就能看見不屬於這個世界的影子。」陳靜宜坐在昏暗的地下室角落，雙手緊握著一串舊念珠，「那天半夜三點，紅磚牆縫隙裡滲出一股冷氣，像是有什麼東西在拉扯現實的縫隙。」</p>\n\n<p>她描述那股力量並非單純的鬼魂，而是<mark>現實扭曲</mark>的跡象：牆面上的磚塊會在瞬間重組，時間彷彿在原地打轉。她試圖用通靈儀式引導靈體離開，卻發現每一次唸誦，周圍的光線都會倒退幾秒，聲音也隨著倒流。</p>\n</blockquote>\n\n<p>林志遠記下陳靜宜的話，心中浮現一個疑問：若真有現實扭曲，驅魔又該如何介入？</p>\n\n<p><em>—— 次日清晨，舊茶館 ——</em></p>\n\n<p><strong>第三章｜驅魔師的失敗</strong></p>\n\n<blockquote>\n<p>「我是張維德，專職驅魔三十年。」張維德的聲音沙啞，眼神卻銳利，「這巷子的異象不尋常，符咒、香火、甚至聖水都無法觸及核心。」</p>\n\n<p>他回憶前一次嘗試：在紅磚牆前佈陣，誦經聲未落，牆內傳來的敲門聲卻突然變成自己的心跳聲。張維德發現每當他施展驅魔手印，周圍的空間會<mark>向內塌陷</mark>，連帶著時間也被拉扯，導致儀式中斷，靈體反而更加囂張。</p>\n</blockquote>\n\n<p>林志遠在筆記本上畫下<mark>驅魔手印</mark>與<mark>空間塌陷</mark>的對應關係，隱約察覺驅魔與通靈在這裡竟是同一枚硬幣的兩面。</p>\n\n<p><em>—— 再一次半夜三點，巷口 ——</em></p>\n\n<p><strong>第四章｜迴圈的低語</strong></p>\n\n<p>當林志遠再次站在巷口，手中的錄音筆仍在運轉，耳邊傳來熟悉的敲門聲。他低頭看筆記本，發現最新的一頁寫著的正是他剛才所經歷的一切——連同他現在的心跳、腳步、甚至思緒。低語聲漸大，彷彿在說：「你也將成為下一份證詞。」</p>\n\n<p>他試圖轉身離開，腳下的紅磚卻在他腳下重組，巷口的燈光倒退，時間再次折疊。林志遠明白，這不是結束，而是另一輪的開始。他在迴圈中聽見自己的聲音，正低聲吟誦著那段從未完成的驅魔咒語。</p>",
+  "horror_score": 42,
+  "horror_type": [
+    "exorcism",
+    "mediumship"
+  ],
+  "fantasy_level": "reality_bending",
+  "narrative_style": "third_person_limited",
+  "pacing": "steady",
+  "ending_type": "cyclic",
+  "perspective": "object",
+  "story_structure": "multiple_testimonies",
+  "adaptation_mode": "inspired_by_clue",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-04",
+  "case_date": "",
+  "source_hash": "9c386048d4bf",
+  "event_hash": "b0d219b4db32",
+  "source_url": "https://bbs.csdn.net/topics/620633613",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1383029189,
+  "director_analysis": {
+    "anomaly_core": "現實扭曲與驅魔通靈交織的迴圈異象",
+    "character_core": "自由撰稿人林志遠與多位見證者的交錯視角",
+    "internal_rule": "半夜三點紅磚縫隙會釋放現實扭曲，驅魔手印與通靈咒語皆會導致空間塌陷並倒轉時間，形成閉環"
+  },
+  "created_at": "2026-12-05T22:17:58.042906Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-333-0075_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-333-0075_scene_open.webp,https://oodh.eu.cc/images/CH-333-0075_scene.webp,https://oodh.eu.cc/images/CH-333-0075_scene_end.webp"
+}
