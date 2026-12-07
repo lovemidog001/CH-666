@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "count": 1,
+  "stories": [
+    {
+      "story_code": "CH-999-0084",
+      "category": "9",
+      "channel": "CH-999",
+      "title": "身分驗證迴圈：安泰人壽的禁忌程式碼",
+      "subtitle": "當系統記憶開始自我重寫，沒人能逃離時間的縫隙",
+      "slug": "shen-fen-yan-zheng-hui-xuan-an-tai-ren-shou-jin-ji-dai-ma",
+      "summary": "安泰人壽資安團隊發現身分驗證模組出現不可解釋的時間迴圈，古老程式碼藏著禁忌知識，調查者在電子郵件與日誌中一步步逼近真相，卻發現結局早已被系統吞噬。",
+      "content": "<p><strong>第一章｜異常日誌</strong></p>\n\n<p>2026 年 11 月 28 日，資安分析師林逸收到一封自動產生的警示郵件，主旨只寫著 <mark>「驗證模組重複執行」</mark>。郵件內容並無異常 IP，只有系統記錄顯示同一組身分證字號在 0.3 秒內被驗證了三次，且每次回傳的時間戳記都比前一次早 12 分鐘。林逸皺眉，將郵件轉發給主管，並標註 <em>「這不像是攻擊，更像是系統自己在倒帶」</em>。</p>\n\n<p class=\"dialogue\"><strong>主管回覆：</strong>「先把日誌鎖定，別讓審計部看到。」</p>\n\n<p>林逸照辦，將相關日誌匯出成加密壓縮檔，存放在離線伺服器。當晚，他在家中開啟檔案，發現日誌裡夾雜著一段不屬於任何模組的舊程式碼註解：<mark>「若時間可逆，身分即可重塑」</mark>。註解日期標示為 1998 年，遠早於公司現有架構。</p>\n\n<p><strong>第二章｜舊程式碼的低語</strong></p>\n\n<p>隔天清晨，林逸在內部論壇發現一則被標記為「機密」的舊專案檔案，標題寫著 <cite>「專案「回聲」：身分驗證與時間同步實驗」</cite>。檔案內容多已被刪除，只剩下一段未刪除的片段：<blockquote>「實驗證明，當驗證請求經過特定雜湊函式，系統會產生一個微觀的時間閉環，使同一身分在同一毫秒內被多次確認。若不加以封存，閉環將持續擴大，最終吞噬所有依賴該模組的交易記錄。」</blockquote></p>\n\n<p>林逸心頭一緊，立即將片段截圖傳給同事陳薇，陳薇回覆：<p class=\"dialogue\"><strong>陳薇：</strong>「這段程式碼還在核心庫裡，只是被註解掉。若有人解除註解，系統就會啟動迴圈。」</p></p>\n\n<p>兩人決定在當晚離線環境中重現實驗。林逸輸入測試身分證字號，啟動驗證流程。螢幕上出現一連串快速閃爍的時間戳，每一次都比前一次早 12 分鐘，直到畫面凍結在 1998 年 12 月 31 日 23:59:59。那一刻，伺服器風扇聲驟停，螢幕只剩下一行紅字：<strong>「知識已覺醒，封印失效」</strong>。</p>\n\n<p><strong>第三章｜時間的縫隙</strong></p>\n\n<p>實驗結束後，林逸發現自己的手機時間自動跳回 1998 年，且無法手動調整。他嘗試重啟手機、更換 SIM 卡，時間依舊固定在那個除夕夜。陳薇傳來訊息：<p class=\"dialogue\"><strong>陳薇：</strong>「我也被鎖在同一天，公司所有伺服器的系統時鐘都同步到 1998 年。」</p></p>\n\n<p>林逸在離線伺服器中翻閱更早的備份，發現一份手寫筆記的掃描檔，筆跡潦草卻清晰可辨：<em>「若知曉時間可逆，便能重塑身分，逃離一切責任。但代價是將永遠困在迴圈，無法抵達未來。」</em> 筆記落款為「專案「回聲」負責人」，名字被墨水遮蔽，只剩下一個符號：<mark>◇</mark>。</p>\n\n<p>林逸試圖將筆記內容上傳至內部知識庫，卻發現上傳按鈕失效，畫面跳出一行提示：<strong>「禁止記錄禁忌知識」</strong>。他意識到，系統已將這段知識判定為違禁，並自動封鎖任何試圖外洩的行為。</p>\n\n<p><strong>第四章｜無法封存的知識</strong></p>\n\n<p>時間迴圈持續擴大，林逸在每一次「重置」中都能保留部分記憶，但周圍同事的記憶卻隨著迴圈重置而消失。他開始在每次迴圈前，將關鍵線索寫在紙本筆記本上，試圖打破數位封鎖。第七次迴圈時，他發現筆記本上的字跡竟然會自動改寫，原本的「◇」變成了「∞」。</p>\n\n<p class=\"dialogue\"><strong>林逸自語：</strong>「這不只是時間迴圈，這是知識在自我演化。」</p>\n\n<p>他嘗試將系統核心程式碼中的關鍵雜湊函式替換為無害版本，但在提交變更的瞬間，系統彈出一個從未見過的對話方塊：<blockquote>「你試圖修改禁忌核心，請確認是否接受永久封存。」</blockquote> 選項只有「接受」與「拒絕」，且「拒絕」按鈕呈灰色不可點選。</p>\n\n<p>林逸猶豫片刻，最終按下「接受」。螢幕閃爍，隨即陷入黑暗，伺服器室的指示燈熄滅，只有應急燈微弱閃爍。</p>\n\n<p><strong>第五章｜缺失的結尾</strong></p>\n\n<p>當林逸再次睜開眼，手機顯示的日期是 2026 年 12 月 1 日，時間 08:00。辦公室裡同事們正常打卡，系統日誌顯示一切運作正常，沒有任何異常紀錄。林逸翻開筆記本，頁面空白，只有最後一頁殘留一行淡墨：<mark>「知識已歸位，迴圈未終」</mark>。</p>\n\n<p>他傳送一封郵件給主管，主旨寫著 <cite>「關於身分驗證模組的後續報告」</cite>，內容卻只有一句話：<em>「請勿嘗試解除任何被註解的程式碼。」</em> 郵件傳送後，系統瞬間回傳一則自動回覆：<strong>「已歸檔，感謝配合。」</strong></p>\n\n<p><em>—— 記錄結束，時間仍在流動 ——</em></p>",
+      "horror_score": 59,
+      "horror_type": [
+        "reality_horror",
+        "time_loop",
+        "forbidden_knowledge"
+      ],
+      "fantasy_level": "mythic",
+      "narrative_style": "epistolary",
+      "pacing": "fast_paced",
+      "ending_type": "missing_ending",
+      "perspective": "object",
+      "story_structure": "slow_reveal",
+      "adaptation_mode": "inspired_by_consequence",
+      "reveal_density": "balanced",
+      "source_kind": "recent_news",
+      "source_date": "2026-12-06",
+      "case_date": "",
+      "source_hash": "3834314b367f",
+      "event_hash": "13e52424bd94",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aS25VWXNwTktGTUhpbXg0Y0pOQlhWcUg5LW00TU1FVkk3cW0wM09jaUJ3RkdCcTZXR044Y3F5azFuYjVFTXdQSWkwejF0TjQ?oc=5",
+      "provider_used": "nvidia",
+      "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "dice_seed": 227069021,
+      "director_analysis": {
+        "anomaly_core": "身分驗證模組內藏禁忌雜湊函式，能產生微觀時間閉環，使同一身分在極短時間內被多次驗證，並隨著知識被喚醒而擴大為宏觀迴圈。",
+        "character_core": "林逸為資安分析師，理性且好奇，在系統異常中逐步發現禁忌知識，試圖以紙本記憶對抗數位封鎖，最終選擇接受系統的封存機制，卻發現迴圈並未真正結束。",
+        "internal_rule": "1. 系統若偵測到禁忌程式碼被啟用，將自動啟動時間迴圈並封鎖所有外洩行為。2. 迴圈每輪倒退 12 分鐘，記憶僅保留於主動記錄者。3. 任何試圖修改核心雜湊函式的行為會觸發「永久封存」提示，僅能接受。4. 禁忌知識具自我演化特性，符號會隨迴圈次數變化。"
+      },
+      "created_at": "2026-12-07T04:14:39.680406Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-999-0084_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-999-0084_scene_open.webp,https://oodh.eu.cc/images/CH-999-0084_scene.webp,https://oodh.eu.cc/images/CH-999-0084_scene_end.webp"
+    }
+  ],
+  "generated_at": "2026-12-07T04:17:10.056859Z",
+  "channel_counts": {
+    "3": 0,
+    "6": 0,
+    "9": 1
+  }
+}
