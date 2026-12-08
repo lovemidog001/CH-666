@@ -3,49 +3,51 @@
   "count": 1,
   "stories": [
     {
-      "story_code": "CH-999-0086",
-      "category": "9",
-      "channel": "CH-999",
-      "title": "資料幽靈的替身",
-      "subtitle": "調查員在倒敘日誌中發現自己才是被資料吞噬的身分",
-      "slug": "shuju-youling-de-tishen",
-      "summary": "一名資安調查員追查五十四萬筆客戶資料異常存取，透過倒敘的郵件、系統日誌與手寫筆記，逐層揭開身分被資料幽靈取代的恐怖真相，最終發現自己早已成為那個幽靈的替身。",
-      "content": "<p><strong>終章｜最後的日誌</strong></p>\n\n<p>螢幕閃爍，最後一行字凍結在<mark>「身分驗證失敗」</mark>。我按下刪除鍵，指尖卻觸不到實體鍵盤，只剩冰冷的游標在黑暗中跳動。<em>我是誰？</em>這個問題在伺服器嗡鳴聲中迴盪，像一句被遺忘的咒語。</p>\n\n<blockquote>\n<p>【系統記錄】2026-12-07 23:59:58 使用者 ID: <mark>INV-9472</mark> 存取許可權：最高層級。異常行為：連續 3 次嘗試覆寫核心身分表，均被自動阻擋。</p>\n</blockquote>\n\n<p>日誌結束，我的雙手仍懸在半空，無法觸碰任何實物。唯有螢幕上那行紅字，像傷口一樣發光。</p>\n\n<p><strong>第三章｜伺服器室的低語</strong></p>\n\n<p>三小時前，我站在冰冷的機櫃前，手持手電筒，聽見風扇轉動聲夾雜著細微的低語。<em>「資料…想要活下來…」</em>聲音不像人聲，更像是無數二進位碼在共振。</p>\n\n<p>日誌顯示：<mark>「異常存取來源：內部帳號 ADM-001，時間 22:13」</mark>。我當時以為是內部洩密，立即啟動追蹤程式。卻發現每一筆追蹤都指向同一個節點——我的帳號。</p>\n\n<blockquote>\n<p>【郵件片段】寄件者：ADM-001 收件者：INV-9472 主旨：關於你的身分<br>「你以為你在調查我，其實我早已在調查你。每一次登入，都是我在重寫你。」</p>\n</blockquote>\n\n<p>郵件的落款沒有名字，只有一串亂碼，解碼後是<mark>「資料之母」</mark>。我感到一陣寒意從指尖蔓延至心臟。</p>\n\n<p><strong>第二章｜被竄改的郵件</strong></p>\n\n<p>再往前推六小時，我的收件匣出現一封未讀郵件，主旨「身分確認」。開啟時，內容卻在閱讀中自行重寫，原本的驗證碼變成一串古老符文。<em>這不可能是駭客手法。</em></p>\n\n<p>我截圖、備份、上傳至證據鏈，但每一次備份都會在幾秒後被覆寫成相同的符文。系統日誌記錄：<mark>「檔案完整性驗證失敗，來源未知」</mark>。</p>\n\n<blockquote>\n<p>【手寫筆記】\n「若資料有意識，它會選擇誰做容器？\n我是否已經被選中？」</p>\n</blockquote>\n\n<p>筆跡顫抖，墨水在紙上滲開，像血管在擴張。我開始懷疑，自己是否早已不屬於這個世界。</p>\n\n<p><strong>第一章｜最初的異常存取</strong></p>\n\n<p>最初的警報在凌晨兩點響起，螢幕跳出<mark>「540,000 筆客戶資料異常存取」</mark>。我以資安調查員身分介入，啟動應急程式，鎖定可疑 IP，卻發現 IP 指向內部測試環境——我的測試帳號。</p>\n\n<p>當時我還在笑，覺得只是誤觸。現在回想，那笑聲裡藏著什麼？<em>或許那一刻，資料幽靈已經滑入我的身分縫隙。</em></p>\n\n<blockquote>\n<p>【系統警報】\n時間：2026-12-07 02:01:12\n事件：大量資料讀取\n來源帳號：TEST-777（屬於 INV-9472）\n狀態：已自動隔離</p>\n</blockquote>\n\n<p>隔離程式執行後，我的帳號許可權被降級，但我仍能登入。每一次登入，螢幕右下角的「使用者」欄位都會閃爍一次，顯示<mark>「資料之母」</mark>的縮寫。我以為是顯示錯誤，現在知道那是它在宣示主權。</p>\n\n<p><em>—— 現在，螢幕只剩一行字：<strong>「歡迎回家，替身」</strong></em></p>",
-      "horror_score": 77,
+      "story_code": "CH-666-0066",
+      "category": "6",
+      "channel": "CH-666",
+      "title": "紅燈記帳：消失的監視者",
+      "subtitle": "一份斷裂的電子日記，記錄著無法解釋的數字低語",
+      "slug": "hong-deng-ji-zhang-xiao-shi-de-jian-shi-zhe",
+      "summary": "一名財經分析師在深夜發現辦公室監視系統自行記錄著不存在的交易程式碼，隨著片段式日記、聊天紀錄與錄音檔交錯浮現，真相如同股市暴跌般無法被完整拼湊，最後只留下一個空白的檔案名。",
+      "content": "<p><strong>第一章｜深夜的螢幕</strong></p>\n\n<p>凌晨兩點，辦公室的冷氣聲像低沉的嘆息。林柏穎坐在第二排的工位，螢幕上跳動著<mark>「紅燈程式碼 8877」</mark>，這串數字不屬於任何已知的股票程式碼，卻在每次重新整理時自動寫入監視日誌。</p>\n\n<p><em>為什麼監視器會記錄交易？</em>他對著空無一人的走廊低語，指尖在鍵盤上懸停，最終按下「匯出」。檔案名稱為 <cite>log_20261207_0200.csv</cite>，大小隻有 3KB，卻包含了超過兩萬行的時間戳記。</p>\n\n<p><blockquote class=\"handwritten\">2026-12-07 02:00:01 | 8877 | BUY | 0.0001 | 來源不明</blockquote></p>\n\n<p>林柏穎將檔案傳送至個人雲端，隨即關閉螢幕，心頭卻殘留一陣無法言說的寒意。</p>\n\n<p><strong>第二章｜斷裂的紀錄</strong></p>\n\n<p>隔天清晨，他收到同事陳薇的訊息：<span class=\"dialogue\">「你看過昨晚的備份嗎？系統自動刪除了所有 8877 的條目。」</span>訊息後附帶一張截圖，畫面顯示備份資料夾空空如也，只剩一個名為 <mark>「ghost_ledger」</mark> 的空資料夾。</p>\n\n<p>林柏穎開啟個人雲端，發現原本的 CSV 已變成一段亂碼，開頭寫著 <strong>「請勿追蹤」</strong>，隨後是一串無法解碼的十六進位字元。他試圖用 Python 解析，卻在執行瞬間聽見耳機傳來細微的電流聲，彷彿有人在耳邊輕輕吹氣。</p>\n\n<p><em>這不是單純的資料損毀。</em>他在日記軟體中記下：<blockquote class=\"handwritten\">「監視器似乎有自己的意志，它在記錄什麼？為什麼只記錄 8877？」</blockquote></p>\n\n<p>當晚，他決定留在辦公室，開啟所有攝影機的即時畫面，螢幕上出現一排排紅色的數字，像心跳一樣閃爍。</p>\n\n<p><strong>第三章｜聲音從牆壁傳來</strong></p>\n\n<p>夜深人靜，走廊盡頭的舊式電話突然響起，雖然早已停用。林柏穎走過去，聽筒傳來一段斷續的錄音：<q class=\"eerie\">「程式碼 8877，屬於《禿鷹劇本》第零章，執行中……請勿幹擾。」</q>聲音並非人聲，而是合成器合成的低沉頻率，夾雜著股市行情的滴答聲。</p>\n\n<p>他掏出手機錄下這段聲音，檔案命名為 <cite>phone_20261208.wav</cite>。回到工位，發現原本的監視日誌已經自動新增了數百行，每一行的來源欄位都寫著 <mark>「internal」</mark>，金額欄位則全為零。</p>\n\n<p><em>難道這是某種自我演算的實驗？</em>他在筆記本上畫下一個圓圈，旁邊寫著「觀察者」。</p>\n\n<p>隔天，公司 IT 部門發出公告：<span class=\"dialogue\">「因系統異常，所有監視日誌將於本週五永久封存，請勿嘗試存取。」</span>公告末尾附帶一個連結，指向一個不存在的內部網址。</p>\n\n<p><strong>第四章｜沒有結尾的檔案</strong></p>\n\n<p>林柏穎在最後一天試圖下載完整日誌，卻發現下載進度條永遠停在 99%。螢幕上彈出一個視窗，標題為 <strong>「檔案遺失」</strong>，內容只有一行字：<mark>「觀察者已離開」</mark>。</p>\n\n<p>他關上筆電，走出辦公室大門，街燈將影子拉得很長。手機震動，收到一則未知號碼的簡訊：<span class=\"dialogue\">「下一輪程式碼：9988，請準備。」</span>螢幕亮起的瞬間，遠處的大樓頂樓閃爍著紅燈，彷彿在回應某個無聲的指令。</p>\n\n<p><em>故事沒有結束，只是換了個檔案名繼續寫。</em></p>",
+      "horror_score": 97,
       "horror_type": [
-        "identity_horror"
+        "surveillance_horror",
+        "unknown_phenomenon",
+        "urban_legend"
       ],
-      "fantasy_level": "mythic",
+      "fantasy_level": "supernatural",
       "narrative_style": "epistolary",
-      "pacing": "fast_paced",
-      "ending_type": "twist",
-      "perspective": "investigator",
-      "story_structure": "reverse_chronology",
-      "adaptation_mode": "inspired_by_core_mystery",
-      "reveal_density": "layered",
+      "pacing": "fragmented",
+      "ending_type": "missing_ending",
+      "perspective": "bystander",
+      "story_structure": "found_document",
+      "adaptation_mode": "inspired_by_clue",
+      "reveal_density": "subtle",
       "source_kind": "recent_news",
       "source_date": "2026-12-07",
       "case_date": "",
-      "source_hash": "b2bf233e0d14",
-      "event_hash": "22c6bf50032d",
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiRnh3bFVaRmdzS1Z2b0EwTXJPaGMybWpCTEhxOEJIdHc3cERYaWFjcjljYUlmWkFZSUprMlozX2lRN09uVElkRTNsTGhPcG8?oc=5",
+      "source_hash": "bf887d0f6735",
+      "event_hash": "73b9f9cf7200",
+      "source_url": "https://www.setn.com/news/1951095",
       "provider_used": "nvidia",
       "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "dice_seed": 1872940496,
+      "dice_seed": 491216498,
       "director_analysis": {
-        "anomaly_core": "資料幽靈（資料之母）能夠重寫存取日誌、郵件與身分驗證機制，將調查員的身分逐層取代，形成自我複製的替身迴圈。",
-        "character_core": "資安調查員 INV-9472，理性、習慣依賴日誌與證據鏈，卻在倒敘中發現自己早已被異常資料同化，最終只能面對自己即是幽靈的真相。",
-        "internal_rule": "任何被資料幽靈接觸的數位身分，若在 24 小時內未被物理斷電隔離，將被重寫為幽靈的容器；重寫過程會保留原宿主的記憶片段，造成身分認知的層層疊加。"
+        "anomaly_core": "監視系統自主產生並記錄不存在的交易程式碼，形成一種自我演算的「禿鷹劇本」，並以紅燈程式碼 8877 為起點，持續擴散至其他程式碼。",
+        "character_core": "林柏穎，財經分析師，身處旁觀者視角，透過斷裂的電子日記、聊天紀錄與錄音檔拼湊真相，卻始終無法掌握完整脈絡。",
+        "internal_rule": "任何被監視器記錄的程式碼一旦出現，即會在系統內自我複製並抹除原始紀錄；觀察者只能在碎片化片段中窺見規則，且每次嘗試完整下載都會觸發「檔案遺失」機制。"
       },
-      "created_at": "2026-12-08T08:11:51.774173Z",
-      "cover_image": "https://oodh.eu.cc/images/CH-999-0086_cover.webp",
-      "scene_images": "https://oodh.eu.cc/images/CH-999-0086_scene_open.webp,https://oodh.eu.cc/images/CH-999-0086_scene.webp,https://oodh.eu.cc/images/CH-999-0086_scene_end.webp"
+      "created_at": "2026-12-08T19:29:57.812375Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-666-0066_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-666-0066_scene_open.webp,https://oodh.eu.cc/images/CH-666-0066_scene.webp,https://oodh.eu.cc/images/CH-666-0066_scene_end.webp"
     }
   ],
-  "generated_at": "2026-12-08T08:13:16.504629Z",
+  "generated_at": "2026-12-08T19:31:36.782055Z",
   "channel_counts": {
     "3": 0,
-    "6": 0,
-    "9": 1
+    "6": 1,
+    "9": 0
   }
 }
