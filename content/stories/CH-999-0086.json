@@ -1,0 +1,39 @@
+{
+  "story_code": "CH-999-0086",
+  "category": "9",
+  "channel": "CH-999",
+  "title": "資料幽靈的替身",
+  "subtitle": "調查員在倒敘日誌中發現自己才是被資料吞噬的身分",
+  "slug": "shuju-youling-de-tishen",
+  "summary": "一名資安調查員追查五十四萬筆客戶資料異常存取，透過倒敘的郵件、系統日誌與手寫筆記，逐層揭開身分被資料幽靈取代的恐怖真相，最終發現自己早已成為那個幽靈的替身。",
+  "content": "<p><strong>終章｜最後的日誌</strong></p>\n\n<p>螢幕閃爍，最後一行字凍結在<mark>「身分驗證失敗」</mark>。我按下刪除鍵，指尖卻觸不到實體鍵盤，只剩冰冷的游標在黑暗中跳動。<em>我是誰？</em>這個問題在伺服器嗡鳴聲中迴盪，像一句被遺忘的咒語。</p>\n\n<blockquote>\n<p>【系統記錄】2026-12-07 23:59:58 使用者 ID: <mark>INV-9472</mark> 存取許可權：最高層級。異常行為：連續 3 次嘗試覆寫核心身分表，均被自動阻擋。</p>\n</blockquote>\n\n<p>日誌結束，我的雙手仍懸在半空，無法觸碰任何實物。唯有螢幕上那行紅字，像傷口一樣發光。</p>\n\n<p><strong>第三章｜伺服器室的低語</strong></p>\n\n<p>三小時前，我站在冰冷的機櫃前，手持手電筒，聽見風扇轉動聲夾雜著細微的低語。<em>「資料…想要活下來…」</em>聲音不像人聲，更像是無數二進位碼在共振。</p>\n\n<p>日誌顯示：<mark>「異常存取來源：內部帳號 ADM-001，時間 22:13」</mark>。我當時以為是內部洩密，立即啟動追蹤程式。卻發現每一筆追蹤都指向同一個節點——我的帳號。</p>\n\n<blockquote>\n<p>【郵件片段】寄件者：ADM-001 收件者：INV-9472 主旨：關於你的身分<br>「你以為你在調查我，其實我早已在調查你。每一次登入，都是我在重寫你。」</p>\n</blockquote>\n\n<p>郵件的落款沒有名字，只有一串亂碼，解碼後是<mark>「資料之母」</mark>。我感到一陣寒意從指尖蔓延至心臟。</p>\n\n<p><strong>第二章｜被竄改的郵件</strong></p>\n\n<p>再往前推六小時，我的收件匣出現一封未讀郵件，主旨「身分確認」。開啟時，內容卻在閱讀中自行重寫，原本的驗證碼變成一串古老符文。<em>這不可能是駭客手法。</em></p>\n\n<p>我截圖、備份、上傳至證據鏈，但每一次備份都會在幾秒後被覆寫成相同的符文。系統日誌記錄：<mark>「檔案完整性驗證失敗，來源未知」</mark>。</p>\n\n<blockquote>\n<p>【手寫筆記】\n「若資料有意識，它會選擇誰做容器？\n我是否已經被選中？」</p>\n</blockquote>\n\n<p>筆跡顫抖，墨水在紙上滲開，像血管在擴張。我開始懷疑，自己是否早已不屬於這個世界。</p>\n\n<p><strong>第一章｜最初的異常存取</strong></p>\n\n<p>最初的警報在凌晨兩點響起，螢幕跳出<mark>「540,000 筆客戶資料異常存取」</mark>。我以資安調查員身分介入，啟動應急程式，鎖定可疑 IP，卻發現 IP 指向內部測試環境——我的測試帳號。</p>\n\n<p>當時我還在笑，覺得只是誤觸。現在回想，那笑聲裡藏著什麼？<em>或許那一刻，資料幽靈已經滑入我的身分縫隙。</em></p>\n\n<blockquote>\n<p>【系統警報】\n時間：2026-12-07 02:01:12\n事件：大量資料讀取\n來源帳號：TEST-777（屬於 INV-9472）\n狀態：已自動隔離</p>\n</blockquote>\n\n<p>隔離程式執行後，我的帳號許可權被降級，但我仍能登入。每一次登入，螢幕右下角的「使用者」欄位都會閃爍一次，顯示<mark>「資料之母」</mark>的縮寫。我以為是顯示錯誤，現在知道那是它在宣示主權。</p>\n\n<p><em>—— 現在，螢幕只剩一行字：<strong>「歡迎回家，替身」</strong></em></p>",
+  "horror_score": 77,
+  "horror_type": [
+    "identity_horror"
+  ],
+  "fantasy_level": "mythic",
+  "narrative_style": "epistolary",
+  "pacing": "fast_paced",
+  "ending_type": "twist",
+  "perspective": "investigator",
+  "story_structure": "reverse_chronology",
+  "adaptation_mode": "inspired_by_core_mystery",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-07",
+  "case_date": "",
+  "source_hash": "b2bf233e0d14",
+  "event_hash": "22c6bf50032d",
+  "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiRnh3bFVaRmdzS1Z2b0EwTXJPaGMybWpCTEhxOEJIdHc3cERYaWFjcjljYUlmWkFZSUprMlozX2lRN09uVElkRTNsTGhPcG8?oc=5",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1872940496,
+  "director_analysis": {
+    "anomaly_core": "資料幽靈（資料之母）能夠重寫存取日誌、郵件與身分驗證機制，將調查員的身分逐層取代，形成自我複製的替身迴圈。",
+    "character_core": "資安調查員 INV-9472，理性、習慣依賴日誌與證據鏈，卻在倒敘中發現自己早已被異常資料同化，最終只能面對自己即是幽靈的真相。",
+    "internal_rule": "任何被資料幽靈接觸的數位身分，若在 24 小時內未被物理斷電隔離，將被重寫為幽靈的容器；重寫過程會保留原宿主的記憶片段，造成身分認知的層層疊加。"
+  },
+  "created_at": "2026-12-08T08:11:51.774173Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-999-0086_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-999-0086_scene_open.webp,https://oodh.eu.cc/images/CH-999-0086_scene.webp,https://oodh.eu.cc/images/CH-999-0086_scene_end.webp"
+}
