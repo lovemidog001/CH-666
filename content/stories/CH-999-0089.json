@@ -1,0 +1,40 @@
+{
+  "story_code": "CH-999-0089",
+  "category": "9",
+  "channel": "CH-999",
+  "title": "山隙裡的長者低語",
+  "subtitle": "調查員在偏遠部落追尋扭曲現實的禁忌",
+  "slug": "mountain-elders-whisper",
+  "summary": "一名獨立調查員深入虛構的高山部落，發現長者接連失蹤、身體出現不可思議的變異，隨著調查深入，現實本身開始扭曲，線索層層疊疊卻無法給出完整答案，留下開放式的不安尾聲。",
+  "content": "<p><strong>第一章｜線索初現</strong></p>\n\n<p>林逸踏上蜿蜒山路時，霧氣像濕重的布簾貼在車窗上，前方的虛構部落「雲嶺」僅在傳說中出現過幾次。他接到匿名信，信上只有一行字：「長者不見了，山在呼吸。」警方把案子歸為走失，卻不敢進入部落核心區。林逸在村口的石柱上發現一排排細微的刻痕，像是指甲抓出的<mark>同心圓</mark>，邊緣還滲著暗紅的殘留物。</p>\n\n<p>村民不願多談，只低聲說：「山神不喜歡被打擾。」林逸在筆記本上畫下刻痕，心中閃過一個念頭：<em>這不是人為的破壞，而是某種規則在顯現。</em></p>\n\n<p><strong>第二章｜部落夜話</strong></p>\n\n<p>夜晚，林逸被邀進長者阿嬤的茅屋，火塘燃著不知名的樹根，煙氣裹著甘草味。阿嬤的手指微微顫抖，指甲根部隱約泛著<mark>淡藍光暈</mark>，彷彿血管在皮下另闢蹊徑。她用沙啞的聲音說：「山神把我們的時間折疊了，年歲不再線性。」</p>\n\n<p>林逸記下每一句話，錄音筆的指示燈在黑暗中閃爍，他感覺自己的心跳與火塘的噼啪聲同步，<em>或許這才是真正的線索。</em></p>\n\n<p><strong>第三章｜肉體異變</strong></p>\n\n<p>清晨，另一位長者被發現倒在溪邊，皮膚呈現半透明的琥珀色，內臟在光線下若隱若現，像是被無形的手重新排列。林逸戴上手套輕觸，指尖傳來一陣<strong>冰冷的電流感</strong>，彷彿觸碰到另一個維度的表面。法醫報告寫著「死因不明，組織結構異常重組」。</p>\n\n<p>他翻閱筆記，發現刻痕的同心圓與長者皮膚上的紋路竟然<mark>完全吻合</mark>。<em>這不再是巧合，而是某種規則在肉體上具象化。</em></p>\n\n<p><strong>第四章｜現實崩解</strong></p>\n\n<p>隨著調查深入，林逸發現村落的小徑開始自我重疊：走著走著，原本的石橋變成了通往同一棟茅屋的兩條路。天空的雲層以肉眼可見的速度旋轉，形成一個巨大的漩渦，中央隱約浮現出<mark>巨大的眼球輪廓</mark>。他的左手手腕突然出現與刻痕相同的同心圓，邊緣微微發光。</p>\n\n<p>在一處廢棄的石壇前，他看見石面刻著古老的符文，中央凹陷處盛著乾涸的黑色液體。林逸將錄音筆放進凹槽，聲音瞬間被扭曲成低沉的吟唱，<em>彷彿山脈本身在低語。</em></p>\n\n<p><strong>第五章｜無盡追尋</strong></p>\n\n<p>試圖離開時，林逸發現下山的公路盡頭又回到了村口的石柱。每一次嘗試，霧氣都濃一度，刻痕在石柱上加深一圈。他聽見耳邊傳來無數細碎的耳語，像是無數長者的聲音交織成一句話：「妳無法帶走山的記憶。」</p>\n\n<p>林逸停下腳步，將筆記本合上，指尖輕觸石柱上最新的同心圓。光暈在他掌心擴散，隨即消失在霧氣中。故事在這裡停住，山仍在呼吸，調查員的腳印還在延伸，沒有終點，只有持續的<strong>低語</strong>。</p>\n\n<blockquote>調查筆記節錄：\n「刻痕、光暈、重組的器官、迴圈的路徑——皆指向同一個核心：山脈本身是一個活著的資訊體，吞噬時間並重寫肉體。」</blockquote>",
+  "horror_score": 51,
+  "horror_type": [
+    "cosmic_horror",
+    "body_horror_extreme"
+  ],
+  "fantasy_level": "reality_bending",
+  "narrative_style": "third_person_omniscient",
+  "pacing": "fast_paced",
+  "ending_type": "open",
+  "perspective": "investigator",
+  "story_structure": "investigation_timeline",
+  "adaptation_mode": "inspired_by_core_mystery",
+  "reveal_density": "layered",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-08",
+  "case_date": "",
+  "source_hash": "c3dc614391a3",
+  "event_hash": "85dd4cd7e1bf",
+  "source_url": "https://n.yam.com/Article/20261209626127",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "dice_seed": 1172395668,
+  "director_analysis": {
+    "anomaly_core": "山脈作為一個跨維度的資訊實體，透過同心圓刻痕將時間折疊、重寫生物體結構，導致現實與肉體同步異變。",
+    "character_core": "林逸以理性調查員身份進入，逐漸被異常規則同化，最終選擇留下成為記錄者，展現好奇與無力的張力。",
+    "internal_rule": "同心圓為核心符號，凡接觸者必產生光暈與組織重組；路徑與空間會依觀察者意識自我重疊，無法以常規物理法則逃離。"
+  },
+  "created_at": "2026-12-09T22:22:13.363182Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-999-0089_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-999-0089_scene_open.webp,https://oodh.eu.cc/images/CH-999-0089_scene.webp,https://oodh.eu.cc/images/CH-999-0089_scene_end.webp"
+}
