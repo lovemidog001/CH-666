@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "count": 1,
+  "stories": [
+    {
+      "story_code": "CH-666-0067",
+      "category": "6",
+      "channel": "CH-666",
+      "title": "健身房的深夜日記",
+      "subtitle": "兩個陌生人、一連串無法解釋的巧合",
+      "slug": "gym-late-night-diary",
+      "summary": "健身房夜班員工以日記形式記錄兩位常客的怪異互動，隨著時間推移，線索逐漸指向一個無法言說的真相。",
+      "content": "<p><strong>第一章｜初次相見</strong></p>\n\n<blockquote class=\"handwritten\"><p>2024-11-01 23:12</p>\n\n<p>今晚換班後，健身房只剩下幾盞感應燈。兩位男士先後進來，穿著相似的深灰運動衣，腳步聲在空蕩蕩的器材區迴盪。他們沒有打招呼，各自佔據一組槓鈴，動作卻驚人同步：舉起、放下、呼吸節奏幾乎一模一樣。我站在前臺，覺得像在看一場排練好的雙人舞。</p></blockquote>\n\n<p>隔天清晨，我在整理會員卡時發現兩人的會員編號只差一位數，註冊日期也相隔不到一週。腦海閃過一個念頭：或許他們是同一批報名的朋友，但為什麼從未見過他們一起說話？</p>\n\n<p><strong>第二章｜火鍋夜</strong></p>\n\n<blockquote class=\"handwritten\"><p>2024-11-08 01:45</p>\n\n<p>深夜收工前，聽見走廊傳來鍋具碰撞聲。推門一看，兩人坐在休息區的折疊桌旁，桌上擺著一鍋滾燙的麻辣鍋。湯底紅亮，食材整齊分佈，連夾菜的筷子都像經過精密計算。他們不發一語，只專注於夾取、吹涼、入口。我躲在門縫，感覺空氣凝結成膠水，連呼吸都變得沉重。</p></blockquote>\n\n<p>事後查閱監控，發現兩人進出健身房的時間點幾乎完全重疊，甚至連飲水機取水的間隔都只有幾秒差距。這種精準度超出一般巧合，卻又找不到任何強制關聯的證據。</p>\n\n<p><strong>第三章｜筆記本</strong></p>\n\n<blockquote class=\"handwritten\"><p>2024-11-15 22:30</p>\n\n<p>今天在器材區角落撿到一本黑色筆記本，封面沒有任何標記。翻開第一頁，寫著：「若時間可被折疊，重合點即為出口。」字跡工整，筆鋒帶著一種冷靜的決斷。隨後幾頁記載了日期、器材組數、組間休息秒數，甚至連每晚火鍋的食材比例都一一列表。最後一頁只有一行：「觀察者在第七夜離開。」</p></blockquote>\n\n<p>我將筆記本交給經理，經理只說「放回原處」，語氣平淡得像在處理遺失的毛巾。那晚下班，我特意多留了一會兒，想看看兩人是否會出現。他們沒來。</p>\n\n<p><strong>第四章｜第七夜</strong></p>\n\n<blockquote class=\"handwritten\"><p>2024-11-21 23:58</p>\n\n<p>第七夜，健身房燈光如常。我坐在前臺，手邊放著那本筆記本。凌晨零點整，門禁系統發出「滴」聲，兩人同時刷卡進入。他們依然穿著深灰運動衣，動作同步得像映象。這次他們沒去器材區，而是直接走向休息區，桌上已擺好空鍋、筷子、調料。其中一個人從口袋掏出一張摺疊的紙條，遞給另一人。另一人展開，輕聲唸道：「觀察者已離開，迴圈重啟。」</p></blockquote>\n\n<p>那一刻，我感到一陣寒意從脊椎爬升。筆記本的最後一行預言成真，而我正是那個「觀察者」。但我並未離開，我仍坐在這裡，記錄著這一切。</p>\n\n<p><strong>第五章｜無盡的重疊</strong></p>\n\n<blockquote class=\"handwritten\"><p>2024-11-22 00:15</p>\n\n<p>兩人吃完火鍋，收拾乾淨，轉身走向出口。門禁再次發出「滴」聲，記錄顯示他們同時離開。我關上日記本，抬頭看向鏡面牆——鏡中只有我一個人，背後空無一物。筆記本的字跡在燈光下似乎微微顫動，彷彿還在繼續書寫。我聽見遠處傳來槓鈴落地的聲音，節奏精準，像心跳，像計時器，正等待下一個重合點的到來。</p></blockquote>\n\n<p>第二天早上，會員系統顯示那兩個編號已被登出，登出時間標記為昨晚零點整。我沒有向任何人提起筆記本的事，只在下班前將它放回器材區角落。或許下一個夜班員工會撿到它，或許不會。唯一確定的是，健身房的燈光依舊會在深夜亮起，等待著下一對同步的身影。</p>",
+      "horror_score": 37,
+      "horror_type": [
+        "psychological",
+        "crime",
+        "reality_horror"
+      ],
+      "fantasy_level": "grounded",
+      "narrative_style": "diary_entry",
+      "pacing": "slow_burn",
+      "ending_type": "twist",
+      "perspective": "bystander",
+      "story_structure": "investigation_timeline",
+      "adaptation_mode": "inspired_by_consequence",
+      "reveal_density": "subtle",
+      "source_kind": "recent_news",
+      "source_date": "2026-12-09",
+      "case_date": "",
+      "source_hash": "5e0e8f571cc5",
+      "event_hash": "7ce78ce0ccd7",
+      "source_url": "https://www.setn.com/news/1951490",
+      "provider_used": "nvidia",
+      "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "dice_seed": 1416050707,
+      "director_analysis": {
+        "anomaly_core": "兩名陌生人以極度精確的同步行為重複出現，並留下預言性筆記本，暗示時間與觀察者之間存在可被操控的重合點。",
+        "character_core": "夜班員工作為旁觀者，透過日記記錄逐步逼近真相，最終發現自己即為預言中的觀察者，卻無法跳出迴圈。",
+        "internal_rule": "同步行為每七夜形成一個迴圈，觀察者在第七夜必須離開才能打破迴圈；若觀察者留下，迴圈將自動重啟，記錄將繼續被書寫。"
+      },
+      "created_at": "2026-12-10T11:20:03.532145Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-666-0067_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-666-0067_scene_open.webp,https://oodh.eu.cc/images/CH-666-0067_scene.webp,https://oodh.eu.cc/images/CH-666-0067_scene_end.webp"
+    }
+  ],
+  "generated_at": "2026-12-10T11:22:01.212707Z",
+  "channel_counts": {
+    "3": 0,
+    "6": 1,
+    "9": 0
+  }
+}
