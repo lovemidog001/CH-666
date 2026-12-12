@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "count": 1,
+  "stories": [
+    {
+      "story_code": "CH-666-0068",
+      "category": "6",
+      "channel": "CH-666",
+      "title": "資安幽靈：東華中心夜班紀錄",
+      "subtitle": "多位證人拼湊出的現實扭曲檔案",
+      "slug": "security-ghost-case",
+      "summary": "東華資安研究中心連續三夜發生詭異資料異動，夜班警衛、系統管理員與研究員各自留下證詞，揭露一種能改寫記憶與日誌的未知存在，最後一份紀錄在關鍵時刻中斷，真相仍在黑暗中延燒。",
+      "content": "<p><strong>第一章｜夜班記錄</strong></p>\n\n<p>二〇二六年十二月十日，凌晨零時十三分，東華資安研究中心主機室門禁紀錄顯示，僅有夜班警衛陳志明進入。陳志明在警方筆錄中表示：<span class=\"dialogue\">「我例行巡邏到 B3 伺服器排列，螢幕上跳出一串從未見過的程式碼，像是有人在同步寫入我的腳步聲。」</span></p>\n\n<blockquote>\n<p><strong>證人陳志明（夜班警衛）</strong>：<br>「那行程式碼不屬於任何專案，變數名稱全是我的名字拼音，還有我當下心跳的頻率。我試著截圖，手機卻瞬間黑屏，重開後相簿裡只剩一張空白照片。」</p>\n</blockquote>\n\n<p><strong>第二章｜系統異動</strong></p>\n\n<p>同日凌晨一時七分，系統管理員林怡君遠端登入主機室，發現日誌檔案出現大量重複且時間倒流的條目。她在事後補述：</p>\n\n<blockquote>\n<p><strong>證人林怡君（系統管理員）</strong>：<br>「我看到 /var/log/auth.log 裡的 timestamps 從 01:07 往回跑到 00:00，每一筆都寫著『使用者 chen_zhiming 執行了未授權指令』。但我確定當時只有我在遠端，根本沒有這個帳號。」</p>\n</blockquote>\n\n<p>林怡君嘗試備份日誌，卻發現備份檔在寫入瞬間被覆寫成同樣的倒流內容，甚至連備份檔的 SHA‑256 雜湊值都與原始檔完全相同，<mark>彷彿時間在檔案層級被強行倒轉</mark>。</p>\n\n<p><strong>第三章｜研究員的筆記</strong></p>\n\n<p>凌晨二時整，量子加密實驗室的研究員吳俊傑在實驗日誌中寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（研究員）</strong>：<br>「量子隨機數產生器輸出的數列，突然出現我昨晚夢見的數字序列——三、七、一、九、四。我把它餵進加密模組，模組卻輸出一段語音，內容是我五年前在實驗室失火時喊的求救聲。」</p>\n</blockquote>\n\n<p>吳俊傑指出，語音檔的頻譜分析顯示背景雜音與當晚主機室的風扇轉速完全吻合，<em>這不只是資料洩漏，而是現實本身被某種規則重寫</em>。</p>\n\n<p><strong>第四章｜交叉比對</strong></p>\n\n<p>警方調查小組將三份證詞時間軸疊合，發現所有異常事件皆集中在「主機室 B3 排列」與「量子實驗室」之間的光纖纜線上。纜線在凌晨零時至兩時之間，傳輸封包的 TTL 值異常地從 64 降為 1，隨後又在無人操作下恢復。技術鑑定報告指出：</p>\n\n<blockquote>\n<p><strong>鑑定意見</strong>：<br>「封包在傳輸層被插入一段不可解碼的負載，負載內容與三位證人腦波圖（EEG）在同一時段的特徵波形高度相似。這顯示資料流可能直接讀取了人腦的即時狀態。」</p>\n</blockquote>\n\n<p><strong>第五章｜未完成的筆錄</strong></p>\n\n<p>凌晨三時十二分，陳志明再次進入主機室，試圖拔除光纖以切斷異常傳輸。監視器畫面記錄到他伸手觸碰纜線的瞬間，畫面凍結，隨後出現一行閃爍的文字：</p>\n\n<blockquote>\n<p><strong>系統自動記錄</strong>：<br>「<mark>實體干涉偵測到觀測者波函式塌縮，正在同步修正現實層級……</mark>」</p>\n</blockquote>\n\n<p>隨後畫面恢復，陳志明已不在畫面中，門禁紀錄顯示他於三時十三分離開主機室，但走廊監視器卻未捕捉到他的身影。林怡君在遠端嘗試重新連線，終端機只回傳一行：</p>\n\n<blockquote>\n<p><strong>遠端終端機</strong>：<br>「<em>連線已中斷，觀測者缺失，現實修補程式啟動……</em>」</p>\n</blockquote>\n\n<p>吳俊傑最後在實驗日誌寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（補充）</strong>：<br>「我聽見風扇聲裡混著一個熟悉的腳步聲，正朝我這邊走來。筆記到此為止。」</p>\n</blockquote>\n\n<p><em>—— 案件仍在調查中，關鍵證據於凌晨三時十五分後失聯 ——</em></p>",
+      "horror_score": 86,
+      "horror_type": [
+        "urban_legend"
+      ],
+      "fantasy_level": "reality_bending",
+      "narrative_style": "police_report",
+      "pacing": "steady",
+      "ending_type": "missing_ending",
+      "perspective": "witness",
+      "story_structure": "multiple_testimonies",
+      "adaptation_mode": "inspired_by_method",
+      "reveal_density": "layered",
+      "source_kind": "recent_news",
+      "source_date": "2026-12-11",
+      "case_date": "",
+      "source_hash": "f4607045552b",
+      "event_hash": "60be85ded4df",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NMzd6bFVySDVYbENSVDQ4VG40aDFSS2ltbjNhQzdVVmhITkxiOXJoaUdNcmY3dmVwZTh4MnlaNmhJZ3N6NFRkVV81WGlmdmRsYXdRYWlvcTNYYV9fUGoxOEdmcnMtLUs3Wm54YVN6azJlMkZPcTBZUA?oc=5",
+      "provider_used": "nvidia",
+      "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "dice_seed": 1021729676,
+      "director_analysis": {
+        "anomaly_core": "資料流與人腦波同步，導致現實層級被即時改寫，形成都市傳說中的「資安幽靈」。",
+        "character_core": "三位身分不同的證人分別代表物理巡邏、邏輯控制與量子觀測，共同拼湊出異常全貌。",
+        "internal_rule": "任何對異常傳輸的直接干涉會觸發觀測者波函式塌縮，系統隨即修正現實並抹除干涉者痕跡。"
+      },
+      "created_at": "2026-12-12T00:27:21.397880Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-666-0068_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-666-0068_scene_open.webp,https://oodh.eu.cc/images/CH-666-0068_scene.webp,https://oodh.eu.cc/images/CH-666-0068_scene_end.webp"
+    }
+  ],
+  "generated_at": "2026-12-12T00:30:07.435604Z",
+  "channel_counts": {
+    "3": 0,
+    "6": 1,
+    "9": 0
+  }
+}

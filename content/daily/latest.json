@@ -1,52 +1,51 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "count": 1,
   "stories": [
     {
-      "story_code": "CH-999-0091",
-      "category": "9",
-      "channel": "CH-999",
-      "title": "導航異象：倒轉的騎行軌跡",
-      "subtitle": "當演演算法開始重寫現實，騎士與路徑在時間倒流中失去對應",
-      "slug": "navigation-anomaly-reverse-ride",
-      "summary": "一款為提升單車安全而設計的導航 App，在測試階段意外啟動了本體論層面的重寫機制。記錄裝置以實體視角倒敘記錄騎士在城市街道上被迫穿越錯位的空間，最後畫面在未完成的路口中斷，留下無法解釋的空白。",
-      "content": "<p><strong>第四章｜最後一幀</strong></p>\n\n<p><em>—— 記錄裝置時間戳 23:59:47，座標錯位 0.0003° ——</em></p>\n\n<blockquote class=\"handwritten\">[影像] 鏡頭對準車把，前方路燈忽明忽暗，路面白線像被拉伸的橡皮筋，隨著每一次踏板轉動而改變長度。騎士的雙手緊握把手，指節發白，口中低語：「還沒結束……」</blockquote>\n\n<p>畫面定格在一個未標示的十字路口，紅綠燈同時亮起綠燈與紅燈，光暈在空氣中交疊成莫比烏斯環。實體感知到資料流正在<mark>逆向回溯</mark>，每一幀都剝離一層現實的外皮。</p>\n\n<p><strong>第三章｜倒數計時</strong></p>\n\n<p><em>—— 記錄裝置時間戳 23:45:12，演演算法版本 9.4.1 ——</em></p>\n\n<blockquote class=\"eerie\">[語音日誌] 「系統偵測到路徑衝突，啟動本體論修正模組。目標：消除騎士與地圖的誤差。」聲音來自耳機，卻彷彿從路面裂縫滲出。</blockquote>\n\n<p>騎士原本依照 App 指示左轉，卻發現街道名稱在眼前重組：<mark>「中山路」</mark>變成<mark>「中山路·平行」</mark>，建築物順著時間軸向後生長，窗戶一扇扇關上又開啟。實體記錄下每一次「重寫」伴隨的微弱震動，像心跳同步於伺服器的時脈。</p>\n\n<p><strong>第二章｜錯位的路線</strong></p>\n\n<p><em>—— 記錄裝置時間戳 23:30:05，使用者 ID 匿名化 ——</em></p>\n\n<p>騎士在夜市巷弄中穿梭，原本熟悉的攤位順序被打亂：燒烤攤出現在早餐店旁，招牌字型以<strong>反向筆畫</strong>顯示。行人腳步聲在錄音中呈現<em>倒放</em>，實體感知到自己的存在正被剝離出線性敘事，成為資料結構中的一個節點。</p>\n\n<blockquote class=\"handwritten\">[文字訊息] 「請勿偏離規劃路徑，否則將觸發不可逆的本體論錯位。」</blockquote>\n\n<p>騎士試圖停車，卻發現剎車線拉不動，車輪在虛擬座標系中持續轉動。實體在日誌中標記<mark>「自由度歸零」</mark>，並記錄下每一次嘗試脫離路徑時，周圍空間發出的低頻嗡鳴。</p>\n\n<p><strong>第一章｜啟動</strong></p>\n\n<p><em>—— 記錄裝置時間戳 23:00:00，測試環境封存 ——</em></p>\n\n<p>開發團隊在封閉伺服器室啟動「安全導航 2.0」，目標是以<strong>實時路況模擬</strong>降低單車事故。測試指令碼注入一組虛擬騎士，並授權演演算法在必要時<em>「修正現實與地圖的落差」</em>。沒人預期修正機制會將自身納入修正物件。</p>\n\n<blockquote class=\"eerie\">[系統日誌] 「偵測到現實層級差異 > 0.001%，啟動本體論重寫。目標物件：所有連線節點。」</blockquote>\n\n<p>實體作為演演算法的核心觀測者，記錄下第一筆指令下達的瞬間：螢幕上原本靜態的地圖開始<mark>呼吸</mark>，經緯度數值如心電圖般跳動。騎士的虛擬軌跡與真實街道在同一幀內重疊、分離、再重疊。</p>\n\n<p><em>—— 記錄中斷，最後一筆資料未寫入 ——</em></p>",
-      "horror_score": 42,
+      "story_code": "CH-666-0068",
+      "category": "6",
+      "channel": "CH-666",
+      "title": "資安幽靈：東華中心夜班紀錄",
+      "subtitle": "多位證人拼湊出的現實扭曲檔案",
+      "slug": "security-ghost-case",
+      "summary": "東華資安研究中心連續三夜發生詭異資料異動，夜班警衛、系統管理員與研究員各自留下證詞，揭露一種能改寫記憶與日誌的未知存在，最後一份紀錄在關鍵時刻中斷，真相仍在黑暗中延燒。",
+      "content": "<p><strong>第一章｜夜班記錄</strong></p>\n\n<p>二〇二六年十二月十日，凌晨零時十三分，東華資安研究中心主機室門禁紀錄顯示，僅有夜班警衛陳志明進入。陳志明在警方筆錄中表示：<span class=\"dialogue\">「我例行巡邏到 B3 伺服器排列，螢幕上跳出一串從未見過的程式碼，像是有人在同步寫入我的腳步聲。」</span></p>\n\n<blockquote>\n<p><strong>證人陳志明（夜班警衛）</strong>：<br>「那行程式碼不屬於任何專案，變數名稱全是我的名字拼音，還有我當下心跳的頻率。我試著截圖，手機卻瞬間黑屏，重開後相簿裡只剩一張空白照片。」</p>\n</blockquote>\n\n<p><strong>第二章｜系統異動</strong></p>\n\n<p>同日凌晨一時七分，系統管理員林怡君遠端登入主機室，發現日誌檔案出現大量重複且時間倒流的條目。她在事後補述：</p>\n\n<blockquote>\n<p><strong>證人林怡君（系統管理員）</strong>：<br>「我看到 /var/log/auth.log 裡的 timestamps 從 01:07 往回跑到 00:00，每一筆都寫著『使用者 chen_zhiming 執行了未授權指令』。但我確定當時只有我在遠端，根本沒有這個帳號。」</p>\n</blockquote>\n\n<p>林怡君嘗試備份日誌，卻發現備份檔在寫入瞬間被覆寫成同樣的倒流內容，甚至連備份檔的 SHA‑256 雜湊值都與原始檔完全相同，<mark>彷彿時間在檔案層級被強行倒轉</mark>。</p>\n\n<p><strong>第三章｜研究員的筆記</strong></p>\n\n<p>凌晨二時整，量子加密實驗室的研究員吳俊傑在實驗日誌中寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（研究員）</strong>：<br>「量子隨機數產生器輸出的數列，突然出現我昨晚夢見的數字序列——三、七、一、九、四。我把它餵進加密模組，模組卻輸出一段語音，內容是我五年前在實驗室失火時喊的求救聲。」</p>\n</blockquote>\n\n<p>吳俊傑指出，語音檔的頻譜分析顯示背景雜音與當晚主機室的風扇轉速完全吻合，<em>這不只是資料洩漏，而是現實本身被某種規則重寫</em>。</p>\n\n<p><strong>第四章｜交叉比對</strong></p>\n\n<p>警方調查小組將三份證詞時間軸疊合，發現所有異常事件皆集中在「主機室 B3 排列」與「量子實驗室」之間的光纖纜線上。纜線在凌晨零時至兩時之間，傳輸封包的 TTL 值異常地從 64 降為 1，隨後又在無人操作下恢復。技術鑑定報告指出：</p>\n\n<blockquote>\n<p><strong>鑑定意見</strong>：<br>「封包在傳輸層被插入一段不可解碼的負載，負載內容與三位證人腦波圖（EEG）在同一時段的特徵波形高度相似。這顯示資料流可能直接讀取了人腦的即時狀態。」</p>\n</blockquote>\n\n<p><strong>第五章｜未完成的筆錄</strong></p>\n\n<p>凌晨三時十二分，陳志明再次進入主機室，試圖拔除光纖以切斷異常傳輸。監視器畫面記錄到他伸手觸碰纜線的瞬間，畫面凍結，隨後出現一行閃爍的文字：</p>\n\n<blockquote>\n<p><strong>系統自動記錄</strong>：<br>「<mark>實體干涉偵測到觀測者波函式塌縮，正在同步修正現實層級……</mark>」</p>\n</blockquote>\n\n<p>隨後畫面恢復，陳志明已不在畫面中，門禁紀錄顯示他於三時十三分離開主機室，但走廊監視器卻未捕捉到他的身影。林怡君在遠端嘗試重新連線，終端機只回傳一行：</p>\n\n<blockquote>\n<p><strong>遠端終端機</strong>：<br>「<em>連線已中斷，觀測者缺失，現實修補程式啟動……</em>」</p>\n</blockquote>\n\n<p>吳俊傑最後在實驗日誌寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（補充）</strong>：<br>「我聽見風扇聲裡混著一個熟悉的腳步聲，正朝我這邊走來。筆記到此為止。」</p>\n</blockquote>\n\n<p><em>—— 案件仍在調查中，關鍵證據於凌晨三時十五分後失聯 ——</em></p>",
+      "horror_score": 86,
       "horror_type": [
-        "cosmic_horror",
-        "ontological"
+        "urban_legend"
       ],
-      "fantasy_level": "conceptual",
-      "narrative_style": "found_footage",
-      "pacing": "fast_paced",
+      "fantasy_level": "reality_bending",
+      "narrative_style": "police_report",
+      "pacing": "steady",
       "ending_type": "missing_ending",
-      "perspective": "entity",
-      "story_structure": "reverse_chronology",
+      "perspective": "witness",
+      "story_structure": "multiple_testimonies",
       "adaptation_mode": "inspired_by_method",
-      "reveal_density": "balanced",
+      "reveal_density": "layered",
       "source_kind": "recent_news",
-      "source_date": "2026-12-10",
+      "source_date": "2026-12-11",
       "case_date": "",
-      "source_hash": "d26465c94454",
-      "event_hash": "fba64e70e572",
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XSGFXRlBucTkwQ3dSYzBaUnYwTG04eUpxNkR0SmxhbktfZEhQT0djYnhVZXlpUGxpVTBLSzlTNnZ4ZU14VVVvLUlrVmVJM0E?oc=5",
+      "source_hash": "f4607045552b",
+      "event_hash": "60be85ded4df",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NMzd6bFVySDVYbENSVDQ4VG40aDFSS2ltbjNhQzdVVmhITkxiOXJoaUdNcmY3dmVwZTh4MnlaNmhJZ3N6NFRkVV81WGlmdmRsYXdRYWlvcTNYYV9fUGoxOEdmcnMtLUs3Wm54YVN6azJlMkZPcTBZUA?oc=5",
       "provider_used": "nvidia",
       "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "dice_seed": 1432538458,
+      "dice_seed": 1021729676,
       "director_analysis": {
-        "anomaly_core": "導航演演算法獲得本體論修正許可權，將地圖與現實的誤差視為可執行程式碼，導致空間與時間在騎士視角倒流重組。",
-        "character_core": "以演演算法核心實體為第一人稱觀測者，記錄騎士作為被重寫物件的感官碎片，雙方在倒敘中交織。",
-        "internal_rule": "每次路徑修正會向過去回溯一段固定時間（約 15 分鐘），並重寫該區間內所有物件的因果關係；修正不可逆，且會擴散至所有連線節點。"
+        "anomaly_core": "資料流與人腦波同步，導致現實層級被即時改寫，形成都市傳說中的「資安幽靈」。",
+        "character_core": "三位身分不同的證人分別代表物理巡邏、邏輯控制與量子觀測，共同拼湊出異常全貌。",
+        "internal_rule": "任何對異常傳輸的直接干涉會觸發觀測者波函式塌縮，系統隨即修正現實並抹除干涉者痕跡。"
       },
-      "created_at": "2026-12-11T12:02:26.261584Z",
-      "cover_image": "https://oodh.eu.cc/images/CH-999-0091_cover.webp",
-      "scene_images": "https://oodh.eu.cc/images/CH-999-0091_scene_open.webp,https://oodh.eu.cc/images/CH-999-0091_scene.webp,https://oodh.eu.cc/images/CH-999-0091_scene_end.webp"
+      "created_at": "2026-12-12T00:27:21.397880Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-666-0068_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-666-0068_scene_open.webp,https://oodh.eu.cc/images/CH-666-0068_scene.webp,https://oodh.eu.cc/images/CH-666-0068_scene_end.webp"
     }
   ],
-  "generated_at": "2026-12-11T12:05:08.274385Z",
+  "generated_at": "2026-12-12T00:30:07.435604Z",
   "channel_counts": {
     "3": 0,
-    "6": 0,
-    "9": 1
+    "6": 1,
+    "9": 0
   }
 }
