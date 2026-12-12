@@ -3,25 +3,26 @@
   "count": 1,
   "stories": [
     {
-      "story_code": "CH-666-0068",
-      "category": "6",
-      "channel": "CH-666",
-      "title": "資安幽靈：東華中心夜班紀錄",
-      "subtitle": "多位證人拼湊出的現實扭曲檔案",
-      "slug": "security-ghost-case",
-      "summary": "東華資安研究中心連續三夜發生詭異資料異動，夜班警衛、系統管理員與研究員各自留下證詞，揭露一種能改寫記憶與日誌的未知存在，最後一份紀錄在關鍵時刻中斷，真相仍在黑暗中延燒。",
-      "content": "<p><strong>第一章｜夜班記錄</strong></p>\n\n<p>二〇二六年十二月十日，凌晨零時十三分，東華資安研究中心主機室門禁紀錄顯示，僅有夜班警衛陳志明進入。陳志明在警方筆錄中表示：<span class=\"dialogue\">「我例行巡邏到 B3 伺服器排列，螢幕上跳出一串從未見過的程式碼，像是有人在同步寫入我的腳步聲。」</span></p>\n\n<blockquote>\n<p><strong>證人陳志明（夜班警衛）</strong>：<br>「那行程式碼不屬於任何專案，變數名稱全是我的名字拼音，還有我當下心跳的頻率。我試著截圖，手機卻瞬間黑屏，重開後相簿裡只剩一張空白照片。」</p>\n</blockquote>\n\n<p><strong>第二章｜系統異動</strong></p>\n\n<p>同日凌晨一時七分，系統管理員林怡君遠端登入主機室，發現日誌檔案出現大量重複且時間倒流的條目。她在事後補述：</p>\n\n<blockquote>\n<p><strong>證人林怡君（系統管理員）</strong>：<br>「我看到 /var/log/auth.log 裡的 timestamps 從 01:07 往回跑到 00:00，每一筆都寫著『使用者 chen_zhiming 執行了未授權指令』。但我確定當時只有我在遠端，根本沒有這個帳號。」</p>\n</blockquote>\n\n<p>林怡君嘗試備份日誌，卻發現備份檔在寫入瞬間被覆寫成同樣的倒流內容，甚至連備份檔的 SHA‑256 雜湊值都與原始檔完全相同，<mark>彷彿時間在檔案層級被強行倒轉</mark>。</p>\n\n<p><strong>第三章｜研究員的筆記</strong></p>\n\n<p>凌晨二時整，量子加密實驗室的研究員吳俊傑在實驗日誌中寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（研究員）</strong>：<br>「量子隨機數產生器輸出的數列，突然出現我昨晚夢見的數字序列——三、七、一、九、四。我把它餵進加密模組，模組卻輸出一段語音，內容是我五年前在實驗室失火時喊的求救聲。」</p>\n</blockquote>\n\n<p>吳俊傑指出，語音檔的頻譜分析顯示背景雜音與當晚主機室的風扇轉速完全吻合，<em>這不只是資料洩漏，而是現實本身被某種規則重寫</em>。</p>\n\n<p><strong>第四章｜交叉比對</strong></p>\n\n<p>警方調查小組將三份證詞時間軸疊合，發現所有異常事件皆集中在「主機室 B3 排列」與「量子實驗室」之間的光纖纜線上。纜線在凌晨零時至兩時之間，傳輸封包的 TTL 值異常地從 64 降為 1，隨後又在無人操作下恢復。技術鑑定報告指出：</p>\n\n<blockquote>\n<p><strong>鑑定意見</strong>：<br>「封包在傳輸層被插入一段不可解碼的負載，負載內容與三位證人腦波圖（EEG）在同一時段的特徵波形高度相似。這顯示資料流可能直接讀取了人腦的即時狀態。」</p>\n</blockquote>\n\n<p><strong>第五章｜未完成的筆錄</strong></p>\n\n<p>凌晨三時十二分，陳志明再次進入主機室，試圖拔除光纖以切斷異常傳輸。監視器畫面記錄到他伸手觸碰纜線的瞬間，畫面凍結，隨後出現一行閃爍的文字：</p>\n\n<blockquote>\n<p><strong>系統自動記錄</strong>：<br>「<mark>實體干涉偵測到觀測者波函式塌縮，正在同步修正現實層級……</mark>」</p>\n</blockquote>\n\n<p>隨後畫面恢復，陳志明已不在畫面中，門禁紀錄顯示他於三時十三分離開主機室，但走廊監視器卻未捕捉到他的身影。林怡君在遠端嘗試重新連線，終端機只回傳一行：</p>\n\n<blockquote>\n<p><strong>遠端終端機</strong>：<br>「<em>連線已中斷，觀測者缺失，現實修補程式啟動……</em>」</p>\n</blockquote>\n\n<p>吳俊傑最後在實驗日誌寫下：</p>\n\n<blockquote>\n<p><strong>證人吳俊傑（補充）</strong>：<br>「我聽見風扇聲裡混著一個熟悉的腳步聲，正朝我這邊走來。筆記到此為止。」</p>\n</blockquote>\n\n<p><em>—— 案件仍在調查中，關鍵證據於凌晨三時十五分後失聯 ——</em></p>",
-      "horror_score": 86,
+      "story_code": "CH-999-0092",
+      "category": "9",
+      "channel": "CH-999",
+      "title": "深夜實驗室的呼吸",
+      "subtitle": "一份未完成的警方紀錄",
+      "slug": "midnight-lab-breath",
+      "summary": "夜班警員在虛構的「楓林科技園區」巡邏時，發現實驗室內傳出非人般的低頻呼吸聲，隨著調查深入，牆壁與裝置開始像活體一樣蠕動，紀錄逐漸失真，真相在層層錯位中無法定格。",
+      "content": "<p><strong>第一章｜夜班巡邏</strong></p>\n\n<p>凌晨兩點，巡邏車停在楓林科技園區的後門，冷風夾著機房散熱風扇的嗡鳴，吹得我制服領口發緊。手電筒光束掃過標示「生物資訊實驗室」的鋼門，門縫縫隙間滲出一股濕冷的鐵銹味，彷彿有什麼東西在裡面呼吸。我按下對講機，聲音乾澀：「指揮中心，這裡是巡邏三號，發現異常聲響，請求支援。」對講機那頭只有靜電噪音，彷彿頻道被什麼吞沒。</p>\n\n<p><em>—— 這不是第一次聽到這種聲音，但從未如此清晰。</em></p>\n\n<p><strong>第二章｜異常訊號</strong></p>\n\n<p>推門而入，實驗室內排列著幾十臺伺服器，螢幕閃爍著資料流，卻沒有一盞燈亮著。牆面上的感測器指示燈呈現詭異的<mark>紫紅色</mark>脈動，像心跳一樣有節奏地擴張收縮。我走近主控臺，鍵盤上沾著一層細微的黏液，指尖觸碰瞬間，螢幕上的程式碼竟自行重組，顯示出一串從未見過的指令：<cite>「啟動細胞重組協議」</cite>。我的指尖微微發麻，彷彿有微弱電流順著神經竄向手臂。</p>\n\n<blockquote>\n<p>警方紀錄 2026-12-11 02:13：巡邏員陳○○報告實驗室內出現非授權程式執行，裝置顯示不明生物訊號，建議立即封鎖區域。</p>\n</blockquote>\n\n<p><strong>第三章｜肉體重組</strong></p>\n\n<p>牆壁開始發出低沉的<strong>咕嚕聲</strong>，像是內部有流體在管道中高速流動。金屬桌面突然鼓起，表面出現細密的<mark>纖維狀突起</mark>，隨著呼吸節奏伸縮，彷彿牆面本身長出了肌肉。我後退幾步，腳底踩到一塊濕滑的物質，低頭一看，是一截斷裂的光纖線，末端纏繞著類似血管的紅色絲狀物。空氣中瀰漫著銅錢味與淡淡的甲醛氣息，鼻腔深處泛起一陣惡心。</p>\n\n<p><em>—— 這不像是裝置故障，更像是某種生物在利用基礎建設作為宿主。</em></p>\n\n<p><strong>第四章｜報告缺口</strong></p>\n\n<p>對講機突然炸裂出一陣尖銳的啁啾，隨後歸於死寂。我掏出手機想拍照，鏡頭對準牆面時，畫面卻出現嚴重的<mark>幀數撕裂</mark>，畫面中的纖維突起以肉眼可見的速度生長，並在螢幕上形成一行扭曲的文字：<q>「觀察者已納入樣本庫」</q>。手機螢幕隨即黑屏，電池發燙滾燙，我不得不丟在地上。四周的伺服器風扇轉速驟降，隨之而來的是一陣更深沉、更有節奏的呼吸聲，彷彿整棟大樓都在同步吸氣、呼氣。</p>\n\n<blockquote>\n<p>警方紀錄 2026-12-11 02:27：巡邏員失聯，最後通訊記錄顯示裝置異常發熱，現場無人員傷亡紀錄，建議列為<strong>未解案件</strong>封存。</p>\n</blockquote>\n\n<p><em>—— 記錄到這裡就中斷了，後續的頁面被不明液體浸蝕，字跡模糊不清。</em></p>\n\n<p>我站在走廊盡頭，手電筒光束在黑暗中顫抖，聽見身後傳來輕微的<strong>濕潤摩擦聲</strong>，像是無數微小的腳步在牆壁內部爬行。冷汗順著脊背滑下，我知道這份報告永遠不會被完整呈現，因為真正的「呼吸」才剛剛開始，而我，或許已經成為了它的一部分。</p>",
+      "horror_score": 98,
       "horror_type": [
-        "urban_legend"
+        "reality_horror",
+        "body_horror_extreme"
       ],
       "fantasy_level": "reality_bending",
       "narrative_style": "police_report",
-      "pacing": "steady",
-      "ending_type": "missing_ending",
-      "perspective": "witness",
-      "story_structure": "multiple_testimonies",
-      "adaptation_mode": "inspired_by_method",
+      "pacing": "disorienting",
+      "ending_type": "open",
+      "perspective": "bystander",
+      "story_structure": "unreliable_narrator",
+      "adaptation_mode": "inspired_by_investigation",
       "reveal_density": "layered",
       "source_kind": "recent_news",
       "source_date": "2026-12-11",
@@ -31,21 +32,21 @@
       "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NMzd6bFVySDVYbENSVDQ4VG40aDFSS2ltbjNhQzdVVmhITkxiOXJoaUdNcmY3dmVwZTh4MnlaNmhJZ3N6NFRkVV81WGlmdmRsYXdRYWlvcTNYYV9fUGoxOEdmcnMtLUs3Wm54YVN6azJlMkZPcTBZUA?oc=5",
       "provider_used": "nvidia",
       "provider_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "dice_seed": 1021729676,
+      "dice_seed": 433135647,
       "director_analysis": {
-        "anomaly_core": "資料流與人腦波同步，導致現實層級被即時改寫，形成都市傳說中的「資安幽靈」。",
-        "character_core": "三位身分不同的證人分別代表物理巡邏、邏輯控制與量子觀測，共同拼湊出異常全貌。",
-        "internal_rule": "任何對異常傳輸的直接干涉會觸發觀測者波函式塌縮，系統隨即修正現實並抹除干涉者痕跡。"
+        "anomaly_core": "實驗室基礎建設被未知生物實體同化，產生現實扭曲與肉體重組現象，呼吸聲為實體擴張的聽覺投射。",
+        "character_core": "以旁觀者視角的夜班巡邏員為核心，透過其不完整紀錄與主觀感知，呈現不可靠敘事與層層遞進的恐懼。",
+        "internal_rule": "異常實體僅在無人直接觀測時加速生長，任何記錄裝置一旦捕捉影像即觸發資料損毀，且實體會將觀察者納入其樣本庫，導致敘事視角逐漸失真。"
       },
-      "created_at": "2026-12-12T00:27:21.397880Z",
-      "cover_image": "https://oodh.eu.cc/images/CH-666-0068_cover.webp",
-      "scene_images": "https://oodh.eu.cc/images/CH-666-0068_scene_open.webp,https://oodh.eu.cc/images/CH-666-0068_scene.webp,https://oodh.eu.cc/images/CH-666-0068_scene_end.webp"
+      "created_at": "2026-12-12T07:38:32.128598Z",
+      "cover_image": "https://oodh.eu.cc/images/CH-999-0092_cover.webp",
+      "scene_images": "https://oodh.eu.cc/images/CH-999-0092_scene_open.webp,https://oodh.eu.cc/images/CH-999-0092_scene.webp,https://oodh.eu.cc/images/CH-999-0092_scene_end.webp"
     }
   ],
-  "generated_at": "2026-12-12T00:30:07.435604Z",
+  "generated_at": "2026-12-12T07:41:17.577380Z",
   "channel_counts": {
     "3": 0,
-    "6": 1,
-    "9": 0
+    "6": 0,
+    "9": 1
   }
 }
