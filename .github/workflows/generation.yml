@@ -4,8 +4,7 @@ on:
   schedule:
     # Asia/Taipei (UTC+8): 07:04, 10:06, 13:03, 16:07, 19:02, 01:01
     - cron: '6 23 * * *'   # 07:00 TWT
-    - cron: '7 7 * * *'    # 15:00 TWT
-    - cron: '8 15 * * *'   # 23:00 TWT 
+    - cron: '8 11 * * *'   # 23:00 TWT 
   workflow_dispatch:
     inputs:
       force_date:
