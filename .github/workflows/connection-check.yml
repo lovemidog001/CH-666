@@ -13,6 +13,8 @@ jobs:
     steps:
       - name: Check FTP and website connections
         env:
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           FTP_HOST: ${{ secrets.FTP_HOST }}
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_PASS: ${{ secrets.FTP_PASS }}
@@ -29,8 +31,10 @@ jobs:
           import urllib.error
           from urllib.parse import urlsplit
 
-          required = ["FTP_HOST", "FTP_USER", "FTP_PASS", "FTP_PATH", "SITE_URL", "UPDATE_URL", "UPDATE_TOKEN"]
+          required = ["AGNES_API_KEY", "NVIDIA_API_KEY", "FTP_HOST", "FTP_USER", "FTP_PASS", "FTP_PATH", "SITE_URL", "UPDATE_URL", "UPDATE_TOKEN"]
           missing = [name for name in required if not os.environ.get(name)]
+          for name in required:
+              print(name + ": " + ("configured" if name not in missing else "missing"))
           if missing:
               print("Missing secrets: " + ", ".join(missing))
               sys.exit(1)
