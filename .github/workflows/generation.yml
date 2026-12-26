@@ -154,10 +154,12 @@ jobs:
       - name: Notify Serv00
         if: steps.generate.outputs.generated_count != '' && steps.generate.outputs.generated_count != '0'
         env:
-          SERV00_UPDATE_URL: ${{ secrets.SERV00_UPDATE_URL }}
-          SERV00_UPDATE_TOKEN: ${{ secrets.SERV00_UPDATE_TOKEN }}
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+          FTP_PATH: ${{ secrets.FTP_PATH }}
           STORY_CODES: ${{ steps.generate.outputs.story_codes }}
-        run: python scripts/notify.py --url "$SERV00_UPDATE_URL" --token "$SERV00_UPDATE_TOKEN" --stories "$STORY_CODES" --content-dir content
+        run: python scripts/notify.py --mode ftp --stories "$STORY_CODES" --content-dir content
 
       - name: Generation summary
         if: always()
