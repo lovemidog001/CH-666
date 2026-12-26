@@ -39,7 +39,7 @@ jobs:
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
-          SERV00_UPDATE_URL: ${{ secrets.SERV00_UPDATE_URL }}
+          UPDATE_URL: ${{ secrets.UPDATE_URL }}
           SERV00_UPDATE_TOKEN: ${{ secrets.SERV00_UPDATE_TOKEN }}
           FTP_HOST: ${{ secrets.FTP_HOST }}
           FTP_USER: ${{ secrets.FTP_USER }}
@@ -49,7 +49,7 @@ jobs:
         run: |
           python - <<'PY'
           import os, sys
-          required = ['NVIDIA_API_KEY','AGNES_API_KEY','SERV00_UPDATE_URL','SERV00_UPDATE_TOKEN',
+          required = ['NVIDIA_API_KEY','AGNES_API_KEY','UPDATE_URL','SERV00_UPDATE_TOKEN',
                       'FTP_HOST','FTP_USER','FTP_PASS','FTP_PATH','SITE_URL']
           missing = [key for key in required if not os.getenv(key)]
           if missing:
@@ -116,13 +116,13 @@ jobs:
             fi
           fi
 
-      - name: Notify Serv00
+      - name: Notify website
         if: steps.generate.outputs.generated_count != '' && steps.generate.outputs.generated_count != '0'
         env:
-          SERV00_UPDATE_URL: ${{ secrets.SERV00_UPDATE_URL }}
+          UPDATE_URL: ${{ secrets.UPDATE_URL }}
           SERV00_UPDATE_TOKEN: ${{ secrets.SERV00_UPDATE_TOKEN }}
           STORY_CODES: ${{ steps.generate.outputs.story_codes }}
-        run: python scripts/notify.py --url "$SERV00_UPDATE_URL" --token "$SERV00_UPDATE_TOKEN" --stories "$STORY_CODES" --content-dir content
+        run: python scripts/notify.py --url "$UPDATE_URL" --token "$SERV00_UPDATE_TOKEN" --stories "$STORY_CODES" --content-dir content
 
       - name: Generation summary
         if: always()
