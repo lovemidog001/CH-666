@@ -476,7 +476,7 @@ def provider_story_object(envelope):
         elif isinstance(value,list) and len(value)==1:
             value=value[0]
         elif isinstance(value,dict):
-            if "title" in value and "content" in value:
+            if ("title" in value and "content" in value) or isinstance(value.get("images"),list):
                 return value
             nested=next((value[k] for k in ("story","result","data") if k in value),None)
             if nested is None:
@@ -491,6 +491,8 @@ def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85
         key=os.getenv("NVIDIA_API_KEY","")
         url="https://integrate.api.nvidia.com/v1/chat/completions"
         models=[os.getenv("NVIDIA_MODEL") or "nvidia/nemotron-3-ultra-550b-a55b"]
+        if not os.getenv("NVIDIA_MODEL"):
+            models.extend(["nvidia/llama-3.3-nemotron-super-49b-v1","openai/gpt-oss-120b"])
     else:
         key=os.getenv("AGNES_API_KEY","")
         url="https://apihub.agnes-ai.com/v1/chat/completions"
