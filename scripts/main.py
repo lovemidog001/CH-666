@@ -452,73 +452,29 @@ def validate_story_output(story):
         issues.append(f"story text too short: {len(visible_text)} visible characters (min 900)")
     return issues
 
-def provider_story_object(envelope):
-    """Extract the final assistant content from a chat completion."""
-    if not isinstance(envelope,dict):
-        raise RuntimeError("chat response must be an object")
-    choices=envelope.get("choices")
-    if not isinstance(choices,list) or not choices:
-        raise RuntimeError("chat response has no choices")
-    choice=choices[0]
-    if not isinstance(choice,dict):
-        raise RuntimeError("invalid chat choice")
-    message=choice.get("message") or {}
-    if not isinstance(message,dict):
-        raise RuntimeError("invalid chat message")
-    content=message.get("content")
-    if isinstance(content,list):
-        content="".join(str(part.get("text","")) for part in content
-                        if isinstance(part,dict) and part.get("type") in ("text","output_text"))
-    value=content
-    for _ in range(3):
-        if isinstance(value,str):
-            value=parse_json(value)
-        elif isinstance(value,list) and len(value)==1:
-            value=value[0]
-        elif isinstance(value,dict):
-            if ("title" in value and "content" in value) or isinstance(value.get("images"),list):
-                return value
-            nested=next((value[k] for k in ("story","result","data") if k in value),None)
-            if nested is None:
-                break
-            value=nested
-        else:
-            break
-    raise RuntimeError("assistant did not return a story JSON object (finish_reason="+str(choice.get("finish_reason","unknown"))+")")
-
 def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85):
     if name=="nvidia":
-        key=os.getenv("NVIDIA_API_KEY","")
-        url="https://integrate.api.nvidia.com/v1/chat/completions"
-        models=[os.getenv("NVIDIA_MODEL") or "nvidia/nemotron-3-ultra-550b-a55b"]
-        if not os.getenv("NVIDIA_MODEL"):
-            models.extend(["nvidia/llama-3.3-nemotron-super-49b-v1","openai/gpt-oss-120b"])
+        key=os.getenv("NVIDIA_API_KEY",""); url="https://integrate.api.nvidia.com/v1/chat/completions"; model=os.getenv("NVIDIA_MODEL","nvidia/nemotron-3-ultra-550b-a55b")
     else:
-        key=os.getenv("AGNES_API_KEY","")
-        url="https://apihub.agnes-ai.com/v1/chat/completions"
-        models=[os.getenv("AGNES_MODEL") or "agnes-3.0-flash"]
-        if not os.getenv("AGNES_MODEL"):
-            models.append("agnes-2.5-flash")
+        key=os.getenv("AGNES_API_KEY",""); url="https://apihub.agnes-ai.com/v1/chat/completions"; model=os.getenv("AGNES_MODEL","agnes-2.5-flash")
     if not key: raise RuntimeError(name+" API key missing")
+    body={"model":model,"messages":[{"role":"system","content":system},{"role":"user","content":prompt}],"temperature":temperature,"max_tokens":max_tokens,"stream":False}
     last=None
-    for model in models:
-        body={"model":model,"messages":[{"role":"system","content":system},{"role":"user","content":prompt}],"temperature":temperature,"max_tokens":max_tokens,"stream":False}
-        for attempt in range(attempts):
-            try:
-                r=requests.post(url,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},json=body,timeout=180)
-                if r.status_code==404:
-                    last=RuntimeError("HTTP 404 for model "+model)
-                    log(f"  {name} model {model} returned 404")
-                    break
-                r.raise_for_status()
-                story=provider_story_object(r.json())
-                return story,model
-            except Exception as e:
-                last=e
-                if isinstance(e,requests.exceptions.HTTPError) and e.response is not None and e.response.status_code in (400,401,403):
-                    break
-                log(f"  {name} model {model} attempt {attempt+1}/{attempts}: {type(e).__name__}: {e}")
-                if attempt<attempts-1: time.sleep(min(12,2**(attempt+1)))
+    for attempt in range(attempts):
+        try:
+            r=requests.post(url,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},json=body,timeout=180)
+            if r.status_code in (429,500,502,503,504) and attempt<attempts-1:
+                delay=3*(2**attempt)
+                log(f"  {name} HTTP {r.status_code}; retry {attempt+1}/{attempts-1} after {delay}s")
+                time.sleep(delay)
+                continue
+            r.raise_for_status(); obj=r.json()
+            story=parse_json(obj["choices"][0]["message"]["content"])
+            if not isinstance(story,dict): raise RuntimeError("response must be a JSON object")
+            return story,model
+        except Exception as e:
+            last=e
+            if attempt<attempts-1: time.sleep(min(12,2**(attempt+1)))
     raise RuntimeError(f"{name} failed: {last}")
 
 def make_story(article,cat,dice):
@@ -557,33 +513,18 @@ def make_story(article,cat,dice):
 純 JSON 格式：{{"title":"15至40字、直接呈現故事主題且不含分類或系列編號的標題","subtitle":"補充故事核心的短副標題，不含頻道名、檔案或案件編號","slug":"lowercase-ascii-slug","summary":"80至160字摘要","content":"以 HTML 段落標籤排版的完整故事","director_analysis":{{"anomaly_core":"異常核心","character_core":"角色核心","internal_rule":"異常規則"}}}}"""
     errors=[]
     for provider in ("nvidia","agnes"):
-        repair_notes=""
-        for generation_attempt in range(2):
-            try:
-                request_prompt=prompt
-                if repair_notes:
-                    request_prompt += (
-                        "\n\n【修稿重試】上一版未通過檢查："+repair_notes+
-                        "。請重新輸出完整合法 JSON；title 必須直接命名故事主題，不得含頻道或編號；"
-                        "content 必須是至少 1200 個可見中文字的完整故事，不能只輸出摘要或片段；"
-                        "保留原本素材轉化、角色、規則與結局，並符合所有 HTML 與格式規則。"
-                    )
-                story,model=call_provider(provider,request_prompt,system,max_tokens=9000,attempts=2,temperature=0.8)
-                story=traditionalize_story(story)
-                slug=re.sub(r"[^a-z0-9-]+","-",str(story.get("slug") or story["title"].lower())).strip("-")[:70].strip("-") or "case-"+article["source_hash"]
-                story["slug"]=slug; story["summary"]=str(story.get("summary") or story["content"][:160]); story["subtitle"]=str(story.get("subtitle") or story["summary"] or story["title"])
-                story["director_analysis"]=story.get("director_analysis") if isinstance(story.get("director_analysis"),dict) else {}
-                story["content"]=repair_story_html(story["content"])
-                issues=validate_story_output(story)
-                if issues:
-                    repair_notes="; ".join(issues[:5])
-                    raise RuntimeError("story validation failed: " + repair_notes)
-                return story,provider,model
-            except Exception as e:
-                log(f"  {provider} attempt {generation_attempt+1}/2 failed: {e}")
-                errors.append(f"{provider}: {e}")
-                if generation_attempt == 0 and "story validation failed" not in str(e):
-                    break
+        try:
+            story,model=call_provider(provider,prompt,system)
+            story=traditionalize_story(story)
+            slug=re.sub(r"[^a-z0-9-]+","-",str(story.get("slug") or story["title"].lower())).strip("-")[:70].strip("-") or "case-"+article["source_hash"]
+            story["slug"]=slug; story["summary"]=str(story.get("summary") or story["content"][:160]); story["subtitle"]=str(story.get("subtitle") or story["summary"] or story["title"])
+            story["director_analysis"]=story.get("director_analysis") if isinstance(story.get("director_analysis"),dict) else {}
+            story["content"]=repair_story_html(story["content"])
+            issues=validate_story_output(story)
+            if issues: raise RuntimeError("story validation failed: " + "; ".join(issues[:5]))
+            return story,provider,model
+        except Exception as e:
+            log(f"  {provider} failed: {e}"); errors.append(str(e))
     raise RuntimeError("all text providers failed: "+"; ".join(errors))
 
 def generate_image_nvidia(prompt):
@@ -734,34 +675,26 @@ def request_visual_brief(system,prompt):
     return None
 
 def make_images(story,cat,dice):
-    """Require a cover and at least one scene; other scene illustrations are optional."""
+    """Generate story-specific illustrations.
+
+    SCENE_IMAGE_COUNT=3 (manual runs that also render a video) additionally creates an opening and an ending
+    still, uploaded as <code>_scene_open.webp / <code>_scene_end.webp. They are used only as video keyframes and are
+    not added to the story JSON, so the website's cover_image / scene_images contract is unchanged.
+    """
     import image_prompts
-    plan=image_prompts.plan_images(story,cat,dice,ask=request_visual_brief)
-    urls={shot["kind"]:"" for shot in plan}
+    plan=image_prompts.plan_images(story,cat,dice,ask=request_visual_brief,extra_scenes=os.getenv("SCENE_IMAGE_COUNT","1").strip()=="3")
+    local_dir=os.getenv("STORY_IMAGE_DIR","").strip()
+    urls={"cover":"","scene":""}
     for shot in plan:
         kind=shot["kind"]
         log(f"  Image prompt [{kind}, {shot['source']}]: {shot['prompt'][:400]}")
-        last_error=None
-        for attempt in range(2):
-            try:
-                data=generate_image(shot["prompt"])
-                filename=f"{story['story_code']}_{kind}.webp"
-                urls[kind]=upload_image(filename,data)
-                log("  Uploaded "+kind+" image")
-                break
-            except Exception as e:
-                last_error=e
-                log(f"  WARNING: {kind} image attempt {attempt+1}/2 failed: {e}")
-        if not urls[kind]:
-            if kind == "cover":
-                raise RuntimeError(f"Required cover could not be generated or uploaded: {last_error}")
-            log(f"  Optional {kind} illustration unavailable; continuing.")
-    scene_count=sum(bool(urls.get(kind)) for kind in ("scene_open","scene","scene_end"))
-    if not urls.get("cover"):
-        raise RuntimeError("A cover image is required before publishing the story.")
-    if scene_count < 1:
-        raise RuntimeError("At least one scene illustration is required before publishing the story.")
-    log(f"  Illustration set accepted: 1 cover + {scene_count} scene image(s)")
+        try:
+            data=generate_image(shot["prompt"])
+            filename=f"{story['story_code']}_{kind}.webp"
+            if local_dir:
+                Path(local_dir).mkdir(parents=True,exist_ok=True); (Path(local_dir)/filename).write_bytes(data)
+            urls[kind]=upload_image(filename,data); log("  Uploaded "+kind+" image")
+        except Exception as e: log(f"  WARNING: {kind} image failed, story retained: {e}")
     return urls
 
 def main():
@@ -805,9 +738,7 @@ def main():
             ai,provider,model=make_story(article,cat,dice); maxima[cat]+=1; code=f"CH-{cat*3}-{maxima[cat]:04d}"
             story={"story_code":code,"category":cat,"channel":c["channel"],"title":ai["title"],"subtitle":ai["subtitle"],"slug":ai["slug"],"summary":ai["summary"],"content":ai["content"],"horror_score":dice["horror_score"],"horror_type":dice["horror_type"],"fantasy_level":dice["fantasy_level"],"narrative_style":dice["narrative_style"],"pacing":dice["pacing"],"ending_type":dice["ending_type"],"perspective":dice["perspective"],"story_structure":dice["structure"],"adaptation_mode":dice["adaptation_mode"],"reveal_density":dice["reveal_density"],"source_kind":article.get("source_kind","recent_news"),"source_date":article["source_date"],"case_date":article.get("case_date",""),"source_hash":article["source_hash"],"event_hash":article["event_hash"],"source_url":article["source_url"],"provider_used":provider,"provider_model":model,"dice_seed":dice["dice_seed"],"director_analysis":ai["director_analysis"],"created_at":now_iso(),"cover_image":"","scene_images":""}
             if not a.skip_images:
-                imgs=make_images(story,cat,dice)
-                story["cover_image"]=imgs["cover"]
-                story["scene_images"]=",".join(imgs[kind] for kind in ("scene_open","scene","scene_end") if imgs.get(kind))
+                imgs=make_images(story,cat,dice); story["cover_image"]=imgs.get("cover",""); story["scene_images"]=imgs.get("scene","")
             story=clean_image_urls(story)
             (sd/f"{code}.json").write_text(json.dumps(story,ensure_ascii=False,indent=2),encoding="utf-8"); generated.append(story)
             log(f"  Saved {code}; content chars={len(story['content'])}")
@@ -824,6 +755,5 @@ if __name__=="__main__":
     try: main()
     except Exception as e:
         log("FATAL: "+str(e)); output({"generated_count":0,"failed_count":1,"story_codes":""}); sys.exit(1)
-
 
 
