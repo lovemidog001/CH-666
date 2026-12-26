@@ -452,29 +452,71 @@ def validate_story_output(story):
         issues.append(f"story text too short: {len(visible_text)} visible characters (min 900)")
     return issues
 
+def provider_story_object(envelope):
+    """Extract the final assistant content from a chat completion."""
+    if not isinstance(envelope,dict):
+        raise RuntimeError("chat response must be an object")
+    choices=envelope.get("choices")
+    if not isinstance(choices,list) or not choices:
+        raise RuntimeError("chat response has no choices")
+    choice=choices[0]
+    if not isinstance(choice,dict):
+        raise RuntimeError("invalid chat choice")
+    message=choice.get("message") or {}
+    if not isinstance(message,dict):
+        raise RuntimeError("invalid chat message")
+    content=message.get("content")
+    if isinstance(content,list):
+        content="".join(str(part.get("text","")) for part in content
+                        if isinstance(part,dict) and part.get("type") in ("text","output_text"))
+    value=content
+    for _ in range(3):
+        if isinstance(value,str):
+            value=parse_json(value)
+        elif isinstance(value,list) and len(value)==1:
+            value=value[0]
+        elif isinstance(value,dict):
+            if "title" in value and "content" in value:
+                return value
+            nested=next((value[k] for k in ("story","result","data") if k in value),None)
+            if nested is None:
+                break
+            value=nested
+        else:
+            break
+    raise RuntimeError("assistant did not return a story JSON object (finish_reason="+str(choice.get("finish_reason","unknown"))+")")
+
 def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85):
     if name=="nvidia":
-        key=os.getenv("NVIDIA_API_KEY",""); url="https://integrate.api.nvidia.com/v1/chat/completions"; model=os.getenv("NVIDIA_MODEL","nvidia/nemotron-3-ultra-550b-a55b")
+        key=os.getenv("NVIDIA_API_KEY","")
+        url="https://integrate.api.nvidia.com/v1/chat/completions"
+        models=[os.getenv("NVIDIA_MODEL") or "nvidia/nemotron-3-ultra-550b-a55b"]
     else:
-        key=os.getenv("AGNES_API_KEY",""); url="https://apihub.agnes-ai.com/v1/chat/completions"; model=os.getenv("AGNES_MODEL","agnes-2.5-flash")
+        key=os.getenv("AGNES_API_KEY","")
+        url="https://apihub.agnes-ai.com/v1/chat/completions"
+        models=[os.getenv("AGNES_MODEL") or "agnes-3.0-flash"]
+        if not os.getenv("AGNES_MODEL"):
+            models.append("agnes-2.5-flash")
     if not key: raise RuntimeError(name+" API key missing")
-    body={"model":model,"messages":[{"role":"system","content":system},{"role":"user","content":prompt}],"temperature":temperature,"max_tokens":max_tokens,"stream":False}
     last=None
-    for attempt in range(attempts):
-        try:
-            r=requests.post(url,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},json=body,timeout=180)
-            if r.status_code in (429,500,502,503,504) and attempt<attempts-1:
-                delay=3*(2**attempt)
-                log(f"  {name} HTTP {r.status_code}; retry {attempt+1}/{attempts-1} after {delay}s")
-                time.sleep(delay)
-                continue
-            r.raise_for_status(); obj=r.json()
-            story=parse_json(obj["choices"][0]["message"]["content"])
-            if not isinstance(story,dict): raise RuntimeError("response must be a JSON object")
-            return story,model
-        except Exception as e:
-            last=e
-            if attempt<attempts-1: time.sleep(min(12,2**(attempt+1)))
+    for model in models:
+        body={"model":model,"messages":[{"role":"system","content":system},{"role":"user","content":prompt}],"temperature":temperature,"max_tokens":max_tokens,"stream":False}
+        for attempt in range(attempts):
+            try:
+                r=requests.post(url,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},json=body,timeout=180)
+                if r.status_code==404:
+                    last=RuntimeError("HTTP 404 for model "+model)
+                    log(f"  {name} model {model} returned 404")
+                    break
+                r.raise_for_status()
+                story=provider_story_object(r.json())
+                return story,model
+            except Exception as e:
+                last=e
+                if isinstance(e,requests.exceptions.HTTPError) and e.response is not None and e.response.status_code in (400,401,403):
+                    break
+                log(f"  {name} model {model} attempt {attempt+1}/{attempts}: {type(e).__name__}: {e}")
+                if attempt<attempts-1: time.sleep(min(12,2**(attempt+1)))
     raise RuntimeError(f"{name} failed: {last}")
 
 def make_story(article,cat,dice):
