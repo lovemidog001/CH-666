@@ -359,14 +359,35 @@ def traditionalize_story(story):
     return result
 
 def parse_json(s):
-    s=(s or "").strip(); s=re.sub(r"^\x60\x60\x60(?:json)?\s*","",s); s=re.sub(r"\s*\x60\x60\x60$","",s)
-    try: return json.loads(s)
-    except ValueError:
-        m=re.search(r"\{.*\}",s,re.S)
-        if m:
-            try: return json.loads(m.group(0))
-            except ValueError: pass
-    return None
+    """Extract a story object from plain, fenced or double-encoded JSON."""
+    def story_object(value, depth=0):
+        if depth > 4:
+            return None
+        if isinstance(value, dict):
+            if all(isinstance(value.get(k), str) for k in ("title", "content")):
+                return value
+            for key in ("story", "data", "result", "output"):
+                if key in value:
+                    found=story_object(value[key], depth+1)
+                    if found is not None: return found
+        elif isinstance(value, list) and len(value)==1:
+            return story_object(value[0], depth+1)
+        elif isinstance(value, str):
+            value=re.sub(r"^\x60\x60\x60(?:json)?\s*", "", value.strip(), flags=re.I)
+            value=re.sub(r"\s*\x60\x60\x60$", "", value)
+            try:
+                return story_object(json.loads(value), depth+1)
+            except ValueError:
+                decoder=json.JSONDecoder()
+                for match in re.finditer(r"\{", value):
+                    try:
+                        obj, _=decoder.raw_decode(value, match.start())
+                    except ValueError:
+                        continue
+                    found=story_object(obj, depth+1)
+                    if found is not None: return found
+        return None
+    return story_object(s)
 
 class StoryHTMLValidator(HTMLParser):
     """Check generated story HTML against the mobile reader's allowed subset."""
@@ -468,12 +489,31 @@ def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85
                 log(f"  {name} HTTP {r.status_code}; retry {attempt+1}/{attempts-1} after {delay}s")
                 time.sleep(delay)
                 continue
-            r.raise_for_status(); obj=r.json()
-            story=parse_json(obj["choices"][0]["message"]["content"])
-            if not isinstance(story,dict): raise RuntimeError("response must be a JSON object")
+            if r.status_code == 404:
+                raise RuntimeError(f"HTTP 404 for model {model}; check the provider's available model ID")
+            r.raise_for_status()
+            obj=r.json()
+            choices=obj.get("choices") if isinstance(obj,dict) else None
+            if not isinstance(choices,list) or not choices:
+                raise RuntimeError("response has no completion choices")
+            choice=choices[0]
+            if choice.get("finish_reason") == "length":
+                raise RuntimeError("completion was truncated (finish_reason=length)")
+            content=choice.get("message",{}).get("content")
+            if isinstance(content,list):
+                content="".join(part.get("text","") for part in content if isinstance(part,dict) and isinstance(part.get("text"),str))
+            story=parse_json(content)
+            if not isinstance(story,dict):
+                raise RuntimeError("response must contain a story JSON object with title and content")
             return story,model
+        except requests.HTTPError:
+            raise
         except Exception as e:
             last=e
+            if isinstance(e,RuntimeError) and str(e).startswith("HTTP 404"):
+                break
+            if isinstance(e,RuntimeError) and "JSON object" in str(e):
+                body["messages"][-1]["content"]=prompt+"\n請直接輸出單一 JSON 物件，包含 title、subtitle、slug、summary、content、director_analysis。不要使用陣列、Markdown 或額外說明。"
             if attempt<attempts-1: time.sleep(min(12,2**(attempt+1)))
     raise RuntimeError(f"{name} failed: {last}")
 
