@@ -358,12 +358,14 @@ def traditionalize_story(story):
     )
     return result
 
-def parse_json(s):
+def parse_json(s, story_required=True):
     """Extract a story object from plain, fenced or double-encoded JSON."""
     def story_object(value, depth=0):
         if depth > 4:
             return None
         if isinstance(value, dict):
+            if not story_required:
+                return value
             if all(isinstance(value.get(k), str) for k in ("title", "content")):
                 return value
             for key in ("story", "data", "result", "output"):
@@ -473,11 +475,11 @@ def validate_story_output(story):
         issues.append(f"story text too short: {len(visible_text)} visible characters (min 900)")
     return issues
 
-def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85):
+def call_provider(name,prompt,system,max_tokens=16384,attempts=4,temperature=0.85,story_required=True):
     if name=="nvidia":
-        key=os.getenv("NVIDIA_API_KEY",""); url="https://integrate.api.nvidia.com/v1/chat/completions"; model=os.getenv("NVIDIA_MODEL","nvidia/nemotron-3-ultra-550b-a55b")
+        key=os.getenv("NVIDIA_API_KEY",""); url="https://integrate.api.nvidia.com/v1/chat/completions"; model=os.getenv("NVIDIA_MODEL") or "nvidia/nemotron-3.5-lightning-30b-a3b"
     else:
-        key=os.getenv("AGNES_API_KEY",""); url="https://apihub.agnes-ai.com/v1/chat/completions"; model=os.getenv("AGNES_MODEL","agnes-2.5-flash")
+        key=os.getenv("AGNES_API_KEY",""); url="https://apihub.agnes-ai.com/v1/chat/completions"; model=os.getenv("AGNES_MODEL") or "agnes-3.0-flash"
     if not key: raise RuntimeError(name+" API key missing")
     body={"model":model,"messages":[{"role":"system","content":system},{"role":"user","content":prompt}],"temperature":temperature,"max_tokens":max_tokens,"stream":False}
     last=None
@@ -498,13 +500,17 @@ def call_provider(name,prompt,system,max_tokens=6500,attempts=4,temperature=0.85
                 raise RuntimeError("response has no completion choices")
             choice=choices[0]
             if choice.get("finish_reason") == "length":
+                if body["max_tokens"] < 32768 and attempt < attempts-1:
+                    body["max_tokens"]=min(32768,body["max_tokens"]*2)
+                    log(f"  {name} output truncated; retry with max_tokens={body['max_tokens']}")
+                    continue
                 raise RuntimeError("completion was truncated (finish_reason=length)")
             content=choice.get("message",{}).get("content")
             if isinstance(content,list):
                 content="".join(part.get("text","") for part in content if isinstance(part,dict) and isinstance(part.get("text"),str))
-            story=parse_json(content)
+            story=parse_json(content,story_required=story_required)
             if not isinstance(story,dict):
-                raise RuntimeError("response must contain a story JSON object with title and content")
+                raise RuntimeError("response must contain a JSON object")
             return story,model
         except requests.HTTPError:
             raise
@@ -709,7 +715,7 @@ def request_visual_brief(system,prompt):
     """Ask the text providers for English scene descriptions; None means use the rule-based fallback."""
     for provider in ("nvidia","agnes"):
         try:
-            brief,_=call_provider(provider,prompt,system,max_tokens=1500,attempts=2,temperature=0.8)
+            brief,_=call_provider(provider,prompt,system,max_tokens=1500,attempts=2,temperature=0.8,story_required=False)
             return brief
         except Exception as e: log(f"  Visual brief via {provider} failed: {e}")
     return None

@@ -27,6 +27,10 @@ class TextProviderTests(unittest.TestCase):
         for value in ("null", "[]", '"hello"', '{"error":"failed"}'):
             self.assertIsNone(pipeline.parse_json(value))
 
+    def test_visual_brief_is_not_required_to_be_a_story(self):
+        brief = {"images": [{"kind": "cover", "scene": "A dark room"}]}
+        self.assertEqual(pipeline.parse_json(json.dumps(brief), story_required=False), brief)
+
     @mock.patch.dict(os.environ, {"NVIDIA_API_KEY": "test"})
     @mock.patch.object(pipeline.requests, "post")
     def test_404_does_not_retry(self, post):
@@ -48,6 +52,24 @@ class TextProviderTests(unittest.TestCase):
         self.assertEqual(story, STORY)
         self.assertEqual(post.call_count, 2)
         sleep.assert_called_once()
+
+    @mock.patch.dict(os.environ, {"AGNES_API_KEY": "test", "AGNES_MODEL": ""})
+    @mock.patch.object(pipeline.requests, "post")
+    def test_truncation_increases_budget(self, post):
+        first = mock.Mock(status_code=200)
+        first.json.return_value = {"choices": [{"finish_reason": "length"}]}
+        second = mock.Mock(status_code=200)
+        second.json.return_value = {"choices": [{"message": {"content": json.dumps(STORY)}}]}
+        budgets = []
+        responses = iter([first, second])
+
+        def respond(*args, **kwargs):
+            budgets.append((kwargs["json"]["max_tokens"], kwargs["json"]["model"]))
+            return next(responses)
+
+        post.side_effect = respond
+        self.assertEqual(pipeline.call_provider("agnes", "prompt", "system")[0], STORY)
+        self.assertEqual(budgets, [(16384, "agnes-3.0-flash"), (32768, "agnes-3.0-flash")])
 
 
 if __name__ == "__main__":
