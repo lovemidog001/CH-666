@@ -19,7 +19,7 @@ jobs:
           FTP_PATH: ${{ secrets.FTP_PATH }}
           SITE_URL: ${{ secrets.SITE_URL }}
           UPDATE_URL: ${{ secrets.UPDATE_URL }}
-          UPDATE_TOKEN: ${{ secrets.SERV00_UPDATE_TOKEN }}
+          UPDATE_TOKEN: ${{ secrets.UPDATE_TOKEN }}
         run: |
           python - <<'PY'
           import os
