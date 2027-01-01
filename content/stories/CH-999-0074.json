@@ -1,0 +1,41 @@
+{
+  "story_code": "CH-999-0074",
+  "category": "9",
+  "channel": "CH-999",
+  "title": "現實摺痕最後一局無限迴歸實錄故事",
+  "subtitle": "玩家最後的異常筆記",
+  "slug": "reality-bending-loop-tw",
+  "summary": "一位玩家在體驗一款神秘遊戲時，發現時間不斷迴圈，現實與虛構的邊界不斷崩塌。每次重啟都揭示更深的不可名狀，恐懼在迴圈中累積，最終在悲劇性的斷點定格。",
+  "content": "<p>我是一個碎片，一塊從遊戲世界剝離的記憶。每當螢幕亮起，時間就會倒流，我不再知道今天是否是第一次也許永遠不會結束。我感到一種沉甸甸的存在感，卻又無法確認自己的身體在哪裡。<strong>那聲沉悶的響聲，每一次迴圈都在變慢。</strong></p>\n\n<p>第一章：迷宮入口。我記得第一次開啟該遊戲時，畫面是一片漆黑，只有中心浮現一個發光的數字「01」。我按下開始，世界便猛然展開，卻又在隨即消逝。每一次重啟，記憶的碎片都會遞移，像是一條錯綜的捲軸。</p>\n\n<p>但這不僅僅是記憶的錯誤，因為我能感覺到現實的縫隙。每次迴圈，鐘點的指標都會微調，原本熟悉的房間佈局會在轉身間變形。門會消失，窗會出現在原本無開口的牆上。我開始懷疑，這不是遊戲，而是一個被困在時間迴圈中的實驗場。</p>\n\n<p>我記得一個女子的臉，卻叫不出名字。每次迴圈，她都會站在終點的走廊裡，手裡握著一把我從未見過的鑰匙。她張嘴說出的詞彙，總是同樣的卻不同時代的詞彙：「Remember the end, but forget the beginning.」中文翻譯是「記住終點，遺忘開頭」。我每次都聽不懂，直到第七次迴圈，我終於意識到這句話是一個預言，而非單純的對話。</p>\n\n<p>時間的流逝變得模糊。我開始記錄每一次迴圈的細節，卻發現自己的筆記在每次重啟後都會消失。我只好在遊戲內的牆上刻字，試圖留下證據。第一天我刻了「12:13」，第二天同一個位置，刻著「12:14」。時間不再是線性的，它彎曲，如同一條被拉伸的橡膠帶。</p>\n\n<p>現實與遊戲的界限更是不斷模糊。我曾在現實中看到同樣的符號出現在我的房間牆上，那些符號在遊戲中也出現過。我開始懷疑，這場遊戲其實是對某個更大實驗的模擬，而我，只是其中一個被遺棄的參與者。每一次迴圈，我都在試圖打破規則，卻總是回到同一個起點。</p>\n\n<p>第十次迴圈時，我決定不再按下「重啟」鍵。我試圖離開遊戲，卻發現退出按鈕早已消失。螢幕只顯示著一行文字：「你已經選擇了結束，但結束只是另一個開始。」我感到一種前所未有的恐懼，不是因為死亡，而是因為我的存在可能永遠被困在這個迴圈中，永遠重複著同樣的錯誤，永遠無法真正離開。</p>\n\n<p>那一刻，我意識到真正的恐怖不在於時間迴圈本身，而在於為了尋找出路而不得不不斷犧牲自己的記憶與理智。每一次迴圈，我都會失去一段關於自己的記憶，直到最後，我連自己的名字都忘記了。那個女子的臉，終於在無盡的黑暗中清晰顯現，她笑了，然後世界再次歸於黑寂。</p>\n\n<p>我再也沒有醒來。或者也許我已經醒來，但這一切只是另一個更深層的迴圈。我已無法分辨。這就是我留下的最後一段記錄，也是我能給出的唯一答案：時間是一條無盡的迴路，而我，只是其中被遺忘的一個碎片。</p>",
+  "horror_score": 52,
+  "horror_type": [
+    "reality_horror",
+    "time_loop",
+    "ontological"
+  ],
+  "fantasy_level": "reality_bending",
+  "narrative_style": "fragmented_memory",
+  "pacing": "disorienting",
+  "ending_type": "tragic",
+  "perspective": "object",
+  "story_structure": "found_document",
+  "adaptation_mode": "inspired_by_clue",
+  "reveal_density": "balanced",
+  "source_kind": "recent_news",
+  "source_date": "2026-12-31",
+  "case_date": "",
+  "source_hash": "4814c84c41e5",
+  "event_hash": "dabe7eaa8250",
+  "source_url": "https://www.163.com/dy/article/LFHO8HNJ0526D8LR.html",
+  "provider_used": "nvidia",
+  "provider_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "dice_seed": 1576388973,
+  "director_analysis": {
+    "anomaly_core": "時間摺痕",
+    "character_core": "迷路玩家",
+    "internal_rule": "迴圈規則"
+  },
+  "created_at": "2027-01-01T03:56:40.720024Z",
+  "cover_image": "https://oodh.eu.cc/images/CH-999-0074_cover.webp",
+  "scene_images": "https://oodh.eu.cc/images/CH-999-0074_scene.webp"
+}
